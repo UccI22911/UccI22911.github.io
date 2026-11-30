@@ -26,9 +26,17 @@ The examples are separate from query-level benchmark statistics. The manuscript'
 
 ## Deploy to the existing GitHub Pages repository
 
-Copy `index.html`, `styles.css`, `app.js`, `assets/` and `.nojekyll` to the root of `UccI22911/UccI22911.github.io`. Keep `video_1.mp4` in place. The provided ready-to-upload ZIP contains the full static site, including the unchanged original recording.
+Copy `index.html`, `styles.css`, `app.js`, `analytics.js`, `assets/` and `.nojekyll` to the root of `UccI22911/UccI22911.github.io`. Keep `video_1.mp4` in place. The provided ready-to-upload ZIP contains the full static site, including the unchanged original recording.
 
-GitHub Pages should serve the root of the repository's `main` branch. No Node packages, external fonts, analytics, accounts or third-party runtime scripts are required. Displayed formulas are original PDF equation captures, with descriptive alt text.
+GitHub Pages should serve the root of the repository's `main` branch. No Node packages, external fonts or third-party runtime scripts are required for the video companion. Optional owner analytics uses GoatCounter after configuration. Displayed formulas are original PDF equation captures, with descriptive alt text.
+
+## Visit statistics
+
+The private dashboard is https://lqin.goatcounter.com/. The footer’s “Site statistics” link opens its sign-in page. `assets/data/analytics.json` holds only the public site code `lqin`, with no password or API key. Clearing that code and rebuilding disables the integration.
+
+The integration loads asynchronously only on `https://ucci22911.github.io`. It records page visits, removes query strings and section hashes from the page path, and reduces referral URLs to their origin. Local previews, autoplay loops and section navigation do not add visits. Statistics start after activation and cannot reconstruct earlier traffic. Blocking analytics can cause undercounting.
+
+Keep the dashboard private in GoatCounter settings. Integration documentation: https://www.goatcounter.com/help/start
 
 ## Local build records
 
