@@ -1,0 +1,42 @@
+# DragWeave
+
+A research companion for **Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming**.
+
+Live page: https://ucci22911.github.io/dragweave/
+
+## Run locally
+
+No build step or runtime dependencies are required.
+
+```sh
+python3 -m http.server 8080
+```
+
+Then open http://localhost:8080/. Opening `index.html` directly also works. Equations, media, fonts (system stack) and result data do not require a third-party CDN. There is no analytics integration, cookie banner or account system.
+
+## Contents
+
+- Current manuscript and all eleven referenced JPEG figures.
+- Final v12 narrated supplementary video, with burned-in English subtitles.
+- Native WRS optimization replay and short excerpts for repair, refinement and physical failures.
+- Six key mathematical expressions, with descriptive alternative text.
+- All 160 numerical values from Table I in JSON/CSV, plus an interactive view of the three objective-comparison metrics.
+- Asset hashes and manuscript/video provenance in `assets/data/provenance.json`.
+
+The hero and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. The result selector changes the table metric and marks every tied maximum.
+
+## Scientific scope
+
+Simulation statistics reproduce the current manuscript. Repair means graph validity, refinement means reaching zero releases, and ranking means Spearman agreement with the hard connectivity score. Means weight objects equally. The full CSV also includes ESDP/random comparisons and zero-release-witness subsets.
+
+The default optimizer ranks all 110 proposals from 11 populations globally and verifies the Top-10. The accepted trajectory is selected by minimum releases, followed by the hard connectivity score, including the graph-valid initial spline. The native replay is qualitative archived footage, not a fresh optimization or a wall-clock measurement.
+
+The film contains 23 matched simulation/robot sequences across nine cases. Its local grasp/IK labels identify displayed alternatives rather than global analytic root numbers. Physical recordings are qualitative demonstrations. Quantitative outcomes are simulation results. The method uses geometry under a quasi-static assumption, without modeling contact forces, friction or object dynamics.
+
+## Open-source scope
+
+Website code is MIT-licensed. The manuscript, media and research data retain their respective authors' rights. This release does not contain the algorithm implementation, checkpoints, training datasets, private run directories or robot-control configuration. See `LICENSE`.
+
+## Deployment
+
+This directory is published at `/dragweave/` inside the existing `UccI22911/UccI22911.github.io` repository. It does not replace the existing root website. Relative asset paths also allow hosting the directory as a standalone static site.
