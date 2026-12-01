@@ -103,3 +103,37 @@
 }
 video { height: auto; }
 .method-math-link { display: inline-block; margin-top: 14px; color: var(--green); border-bottom: 1px solid #0b655b50; }
+
+/* Keep the question, comparison conditions and interpretation beside each figure. */
+.figure-guide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 44px; max-width: 1100px; margin: 24px auto 0; }
+.figure-guide > div { min-width: 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.figure-guide dt { color: var(--green); font-size: .875rem; font-weight: 700; letter-spacing: .025em; }
+.figure-guide dd { margin: 9px 0 0; font-size: 1rem; line-height: 1.7; color: var(--muted); }
+.intro-guide { grid-column: 1 / -1; width: 100%; max-width: none; margin-top: 2px; }
+.metric-guide { margin-top: 32px; margin-bottom: 64px; max-width: none; }
+.study-setup { padding: 30px 34px; margin: 40px 0 28px; background: white; border: 1px solid var(--line); border-radius: 12px; }
+.setup-intro h3 { margin: 18px 0 14px; font-size: 1.65rem; }
+.setup-intro > p { color: var(--muted); margin-bottom: 24px; }
+.study-setup dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; margin: 0 0 26px; }
+.study-setup dt { font-size: .875rem; font-weight: 700; color: var(--green); margin-bottom: 10px; }
+.study-setup dd { font-size: 1rem; line-height: 1.7; margin: 0; color: var(--muted); }
+.study-setup .setup-defaults { border-top: 1px solid var(--line); padding-top: 18px; margin: 0; color: var(--muted); font-size: .875rem; }
+.study-nav { display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 0 0 18px; border-bottom: 1px solid #c5d6d1; margin-bottom: 32px; }
+.study-nav a { font-size: .875rem; color: var(--green); padding: 7px 0; }
+.study-nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.result-story + .result-story { margin-top: 64px; padding-top: 48px; }
+.result-story .figure-guide { margin-top: 22px; }
+@media (max-width: 1000px) {
+  .study-setup { padding: 26px; }
+  .study-setup dl { grid-template-columns: 1fr; gap: 22px; }
+  .study-setup dl > div { padding-top: 16px; border-top: 1px solid var(--line); }
+  .figure-guide { column-gap: 30px; }
+}
+@media (max-width: 700px) {
+  .figure-guide { grid-template-columns: 1fr; gap: 20px; }
+  .study-setup { padding: 22px; margin-top: 28px; }
+  .setup-intro h3 { font-size: 1.45rem; }
+  .metric-guide { margin-bottom: 42px; }
+  .study-nav { gap: 8px 20px; }
+  .result-story + .result-story { margin-top: 42px; padding-top: 34px; }
+}

@@ -87,5 +87,14 @@
       "z": "blue"
     },
     "audit_sha256": "83fe18cab8d00b989bcf91e241b0ff34fc9da58856e0e53c729b900d15a07d39"
+  },
+  "figure_explanations": {
+    "source": "Current manuscript: graph and score definitions, Experiments and Analysis, and Appendix parameter sensitivity",
+    "manuscript_tex_sha256": "5dba502fd40e8bd55c1882eed1d0f78a1fe824f6e4b197459c1f57d6c352be08",
+    "experimental_studies": 6,
+    "conceptual_guides": 5,
+    "metric_explanations_update_with_selector": true,
+    "shared_setup": true,
+    "scientific_results_and_media_unchanged": true
   }
 }
