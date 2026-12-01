@@ -20,11 +20,11 @@ Then open http://localhost:8080/. Opening `index.html` directly also works. Equa
 - Final v16 narrated supplementary video, with burned-in English subtitles.
 - Native WRS optimization replay in all nine cases, with all ten archived candidate control polygons per generation, highlighted controls, control-yaw arrows and local object frames at 20% of final waypoints, and short excerpts for repair, refinement and physical failures.
 - Six key mathematical expressions taken from the manuscript with display line breaks adapted for the web, compiled with pdflatex and converted to outlined SVG. The reproducible LaTeX sources are included in assets/equations/latex-source.zip. Table symbols also use compiled LaTeX.
-- All 160 numerical values from Table I in JSON/CSV, plus an interactive view of the three objective-comparison metrics. Motivation, setup, results and analysis update with the selected metric.
+- All 160 numerical values from Table I in JSON/CSV, plus three simultaneously visible objective-comparison tables. Each table has its own motivation, setup, results and analysis.
 - Manuscript-grounded reading guides beside the conceptual figures and all six experimental figure studies, with shared setup and direct study navigation.
 - Asset hashes and manuscript/video provenance in `assets/data/provenance.json`.
 
-The hero and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. The result selector changes the table metric and marks every tied maximum.
+The hero and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. Ranking, repair and refinement tables are all visible without JavaScript. Every tied row maximum is marked.
 
 ## Scientific scope
 
