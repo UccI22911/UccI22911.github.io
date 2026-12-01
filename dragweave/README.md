@@ -17,8 +17,8 @@ Then open http://localhost:8080/. Opening `index.html` directly also works. Equa
 ## Contents
 
 - Current manuscript and all eleven referenced JPEG figures.
-- Final v12 narrated supplementary video, with burned-in English subtitles.
-- Native WRS optimization replay and short excerpts for repair, refinement and physical failures.
+- Final v13 narrated supplementary video, with burned-in English subtitles.
+- Native WRS optimization replay with archived control points, control polygon and control-yaw arrows, and short excerpts for repair, refinement and physical failures.
 - Six key mathematical expressions, with descriptive alternative text.
 - All 160 numerical values from Table I in JSON/CSV, plus an interactive view of the three objective-comparison metrics.
 - Asset hashes and manuscript/video provenance in `assets/data/provenance.json`.
