@@ -7,12 +7,12 @@
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
-    "minimum-releases": "$C^\\star(\\tau)=\\min_{z\\in\\mathcal{Z}(\\tau)}N_{\\rm rel}(z)$",
-    "release-prior": "$p_{\\rm st}=e^{-\\Lambda/M},\\qquad p_{\\rm rel}=1-p_{\\rm st}$",
-    "connectivity": "$J_{\\rm hgdp}(\\tau)=-\\log\\sum_{z\\in\\mathcal{T}_L}P_0(z)V_\\tau(z)$",
-    "node-cost": "$c(\\mathbf{v}_{l,k,b})=\\log\\left(1+e^{\\alpha_e(E_\\phi(\\mathbf{T}_l,\\mathbf{g}_k,b)-h_e)/t_e}\\right)$",
-    "surrogate": "$J_{\\rm esdp}(\\tau)=-\\log\\sum_{z\\in\\mathcal{T}_L}P_0(z)e^{-\\bar{C}(z)}$",
-    "selection": "$\\tau^\\star=\\mathrm{lexmin}_{\\tau\\in\\widehat{\\Omega}}\\left(C^\\star(\\tau),J_{\\rm hgdp}(\\tau)\\right)$"
+    "minimum-releases": "\\begin{aligned}C^\\star(\\tau)&=\\min_{z\\in\\mathcal Z(\\tau)}N_{\\rm rel}(z),\\\\[3pt]\nN_{\\rm rel}(z)&=\\sum_{l=1}^{L-1}\nc_{\\rm act}(\\mathbf{v}^-_{l,j,a},\\mathbf{v}^+_{l,k,b}).\\end{aligned}",
+    "release-prior": "p_{\\rm st}=e^{-\\Lambda/M},\\qquad p_{\\rm rel}=1-p_{\\rm st}.",
+    "connectivity": "\\begin{aligned}\nJ_{\\rm hgdp}(\\tau)\n&=-\\log\\sum_{z\\in\\mathcal T_L}P_0(z)V_\\tau(z)\\\\[3pt]&=-\\log\\sum_{r=0}^{M}S_r.\n\\end{aligned}",
+    "node-cost": "c(\\mathbf{v}_{l,k,b})=\\psi\\!\\left(\\alpha_e(E_\\phi(\\mathbf T_l,\\boldsymbol g_k,b)-h_e)/t_e\\right),",
+    "surrogate": "J_{\\rm esdp}(\\tau)=-\\log\\sum_{z\\in\\mathcal T_L}\nP_0(z)\\exp[-\\bar C(z)].",
+    "selection": "\\tau^\\star=\\lexmin\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau))."
   },
   "assets": {
     "assets/paper.pdf": "d514c6f892f919b777ac06c9c2a0b36401c27d066067f4429eb21ca7ad5a1899",
@@ -22,14 +22,17 @@
     "assets/images/video-poster.jpg": "066472862b189ade451b2070d6ebfbfa14e0117dfe0a61463799d6d9b70f0487",
     "assets/images/fig01_drag_trajectory.jpg": "5723dea28230151d510735a03f7e29c281d6b7cd31365ebbe724adfe38b40278",
     "assets/images/optimization-poster.jpg": "f41e5164818d938f53aabbe90fe03c16b333c2b5b13af633495650a46283799d",
+    "assets/images/web_motivation_refinement.jpg": "28deb6f37a5d9e8624a095dc2219012d2d9156e4cce349765a9eefe199821a2a",
     "assets/images/fig06_deformation_budget.jpg": "d4eb1a3961ad43aa282a487f4c352606e81c62f451894958abdce89114ed9249",
     "assets/images/fig09_parameter_sensitivity.jpg": "1c940b61d22b147fca972b9d916bc8dc1e4b630140e9bb070c1039a86c1da0f5",
     "assets/images/fig05_objects_and_grasps.jpg": "eddad057946732d57f6cacc667382aba95a30f675497328ae9016c733612428d",
     "assets/images/fig08_downstream_planning.jpg": "702fc0fa30f70425ed4b05360d12e43589f5e612cd8194fcb533ad04281737e1",
+    "assets/images/web_motivation_repair.jpg": "6cacfcc7cbb34bc2f613d142525eed1578d7f2b039afc9e2f352b6523fd72738",
     "assets/images/repair-poster.jpg": "dd35f61600bb38d5a5dd6fe0aa89d035b220bd9ce0b25206723ef7af1fbdc463",
     "assets/images/fig02_grasp_ik_graph.jpg": "2d38102e3e32af0f53de429d1b0771408e8e14e51d73c9a7c06c1bd131d53278",
     "assets/images/fig06_verification_cost.jpg": "37cc437b27f402e589fbbe4769ea2652d6ae3fb6a70f04e4c600f804129ae06b",
     "assets/images/fig07_refinement_and_planning.jpg": "be2af97a6c8c38e9ac7da8d0f6e2b3ce53cc8cf4035a50c02bf2d60bc798ccd7",
+    "assets/images/web_verification_cost.jpg": "86ea2598b8f99123a13eb5306204017109b55accfb87397b609ac0f66c25a936",
     "assets/images/failure-poster.jpg": "da341d1cddd8ec5bc85df7ee2e2456581e07a8b709c9e7348b93246218a27fa2",
     "assets/images/fig06_trajectory_examples.jpg": "00e37ad89ba8912d305245854c8ec478732253ba03024dafaa2832795ec9895d",
     "assets/video/repair.mp4": "2107380037051f565ce8001bb1280fd57eeb92e33ad4fcc9fd94e4ea8b69df39",
@@ -39,11 +42,24 @@
     "assets/video/supplementary.mp4": "a855869bbc09bfdba4613452a74c9d771f6edb22e28921f92d935057cb711b0c",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
-    "assets/equations/minimum-releases.jpg": "89ea0eb57553dcda8da65dcdf5d147328027a5a53498f0bf36562bd493771bf2",
-    "assets/equations/node-cost.jpg": "6eecbbf7be1d698b9ddfb7b183a85b8738d575db3b009a1feff387a3c98060c4",
-    "assets/equations/release-prior.jpg": "496418aa90cd5b52591c5cd2d51d1b51d2943459d730d84975f72930a8918774",
-    "assets/equations/connectivity.jpg": "eca3c4fe5feb426965576dd4da6d7de9d3bbc7c9f64b0cc8a3a90763caa0cd01",
-    "assets/equations/surrogate.jpg": "17296635bb3b6260bfe054e61ca5931905add9a84f31be8412b5a5f9252e3cfb",
-    "assets/equations/selection.jpg": "754f233c331bad87caa4ca5f04099495c7d6d32bc30995c0fdcc9c9cfb29b7f9"
+    "assets/equations/node-cost.svg": "6425f9ed16ba0a3eb619e8bd6b1a5390a620008ff35d8295863e9f577d9fd8bc",
+    "assets/equations/surrogate.svg": "a6f062ae62708cf3c62a0498b406a04698312da9b231e6c09f26051c7a25cc55",
+    "assets/equations/latex-source.zip": "d84112cfa2dee09a67a6a9305cac9cac6e5ce883c65e4a6a5cc58f954995b033",
+    "assets/equations/connectivity.svg": "776de5b59feafe869307c2831c12965deb94a353c449cc563f8d4ef54edeaff7",
+    "assets/equations/release-prior.svg": "b9feb975eb49313df99865f3fd721bd76e07b322a7ae9567499d1230a46038a0",
+    "assets/equations/inline-j-no-branch.svg": "4057916eed777295399985237c8c20fa9963c33411d2b2d83d4b4ff3cc70f1f3",
+    "assets/equations/minimum-releases.svg": "0be27a002beddc69e5612229d2ebb9201f772fdd31b213044936b0431941b574",
+    "assets/equations/selection.svg": "10f6b527fce5fb746b4f8cd0e1cc935c36186282ff81b764db6bbe53b8502630",
+    "assets/equations/inline-j-esdp.svg": "389f1a5c4da577667cb475cc431acf3c855f032819e8588c32ba1ee80752de75",
+    "assets/equations/inline-j-best.svg": "1c7dbc4e5531a5c6a48ebee7cce115a9a501942ee48fbfe1a0379f87ea0c5404",
+    "assets/equations/inline-j-pos.svg": "a417f1dc18ad1a0bc0f9aafda940bb18a62fb8b9f1c29d53e4ceb28c35064917"
+  },
+  "formula_renderer": {
+    "engine": "pdflatex",
+    "format": "outlined SVG",
+    "converter": "dvisvgm",
+    "source": "Current manuscript equation environments",
+    "mathematical_terms_unchanged": true,
+    "display_line_breaks_adapted": true
   }
 }

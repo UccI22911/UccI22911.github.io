@@ -19,7 +19,7 @@ Then open http://localhost:8080/. Opening `index.html` directly also works. Equa
 - Current manuscript and all eleven referenced JPEG figures.
 - Final v13 narrated supplementary video, with burned-in English subtitles.
 - Native WRS optimization replay with archived control points, control polygon and control-yaw arrows, and short excerpts for repair, refinement and physical failures.
-- Six key mathematical expressions, with descriptive alternative text.
+- Six key mathematical expressions taken from the manuscript with display line breaks adapted for the web, compiled with pdflatex and converted to outlined SVG. The reproducible LaTeX sources are included in assets/equations/latex-source.zip. Table symbols also use compiled LaTeX.
 - All 160 numerical values from Table I in JSON/CSV, plus an interactive view of the three objective-comparison metrics.
 - Asset hashes and manuscript/video provenance in `assets/data/provenance.json`.
 
@@ -40,3 +40,7 @@ Website code is MIT-licensed. The manuscript, media and research data retain the
 ## Deployment
 
 This directory is published at `/dragweave/` inside the existing `UccI22911/UccI22911.github.io` repository. It does not replace the existing root website. Relative asset paths also allow hosting the directory as a standalone static site.
+
+## Figure layout
+
+The motivation figure is displayed as its two complete panels. The four verification-cost panels are arranged in a two-by-two grid with their common time label and original legend. Original figures remain available in the figure viewer. Dense method and result figures use full-width rows and preserve their aspect ratios.
