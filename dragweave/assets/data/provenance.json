@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "d514c6f892f919b777ac06c9c2a0b36401c27d066067f4429eb21ca7ad5a1899",
   "manuscript_tex_sha256": "5dba502fd40e8bd55c1882eed1d0f78a1fe824f6e4b197459c1f57d6c352be08",
-  "video_version": "v15",
-  "video_sha256": "a408048f16467ab58492406f5f163a5b090bf5f8f459504ac10267d914dfbbbd",
+  "video_version": "v16",
+  "video_sha256": "339c002bc5a2910e38214bb66c5ad7b73c5fab9c089cdd6c949ab94d6310f0d3",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -17,7 +17,7 @@
   "assets": {
     "assets/paper.pdf": "d514c6f892f919b777ac06c9c2a0b36401c27d066067f4429eb21ca7ad5a1899",
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
-    "assets/images/refinement-poster.jpg": "637fb5e95b9f58f1ff855a42aeea870885661e0372c31cb3f9bab97de268b1b3",
+    "assets/images/refinement-poster.jpg": "bde8f5e94faab93ed7c45c5cfc8b7d18d69a86e997971dd036b5858fb467097a",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
     "assets/images/video-poster.jpg": "457888e7ac75dbb469b9125069197ec6498b4f72679f768c862b0f0587d54418",
     "assets/images/fig01_drag_trajectory.jpg": "5723dea28230151d510735a03f7e29c281d6b7cd31365ebbe724adfe38b40278",
@@ -28,18 +28,18 @@
     "assets/images/fig05_objects_and_grasps.jpg": "eddad057946732d57f6cacc667382aba95a30f675497328ae9016c733612428d",
     "assets/images/fig08_downstream_planning.jpg": "702fc0fa30f70425ed4b05360d12e43589f5e612cd8194fcb533ad04281737e1",
     "assets/images/web_motivation_repair.jpg": "6cacfcc7cbb34bc2f613d142525eed1578d7f2b039afc9e2f352b6523fd72738",
-    "assets/images/repair-poster.jpg": "a30844ae3ee29d00412e6c91c3e8a717780e632a06073372a967352c0229fce2",
+    "assets/images/repair-poster.jpg": "f33ef8bd4dc156a3b61ca0ca5371d92e7f8ead556205ad406815980c1f9dee89",
     "assets/images/fig02_grasp_ik_graph.jpg": "2d38102e3e32af0f53de429d1b0771408e8e14e51d73c9a7c06c1bd131d53278",
     "assets/images/fig06_verification_cost.jpg": "37cc437b27f402e589fbbe4769ea2652d6ae3fb6a70f04e4c600f804129ae06b",
     "assets/images/fig07_refinement_and_planning.jpg": "be2af97a6c8c38e9ac7da8d0f6e2b3ce53cc8cf4035a50c02bf2d60bc798ccd7",
     "assets/images/web_verification_cost.jpg": "86ea2598b8f99123a13eb5306204017109b55accfb87397b609ac0f66c25a936",
     "assets/images/failure-poster.jpg": "da341d1cddd8ec5bc85df7ee2e2456581e07a8b709c9e7348b93246218a27fa2",
     "assets/images/fig06_trajectory_examples.jpg": "00e37ad89ba8912d305245854c8ec478732253ba03024dafaa2832795ec9895d",
-    "assets/video/repair.mp4": "97ea6c5150d0ba255a172a0ee77f0da4e0777cf0ec5e033b3a91fa0da42cebb4",
+    "assets/video/repair.mp4": "3095f2d3cb00ad9fce19105e665a794477304af0963f97727603818f8b498781",
     "assets/video/optimization.mp4": "3a8247484137a9c8dd8afc168e789a1e695033890a98acc569f74a4c808a48c7",
     "assets/video/failure.mp4": "98879d916b9b0fe8a13125034e65dbfc7e703a318a99767cab622a8fb2b888b3",
-    "assets/video/refinement.mp4": "e9cf5bcb988f027bc22e2192e3e637f941cc60e6e8116e0393c7986c593335c6",
-    "assets/video/supplementary.mp4": "a408048f16467ab58492406f5f163a5b090bf5f8f459504ac10267d914dfbbbd",
+    "assets/video/refinement.mp4": "3a77348e8e2bf86d1d2ae52df8171343e85969f16943431ca1ca95357aabf2fc",
+    "assets/video/supplementary.mp4": "339c002bc5a2910e38214bb66c5ad7b73c5fab9c089cdd6c949ab94d6310f0d3",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "6425f9ed16ba0a3eb619e8bd6b1a5390a620008ff35d8295863e9f577d9fd8bc",
@@ -68,7 +68,11 @@
     "population_size": 10,
     "display": "Blue current generation, orange best-so-far. Green global Top-10 and orange verified choice at selection.",
     "fixed_endpoints": true,
-    "audit_sha256": "fbab17d7b81d5efc14ed50d654b7128c477974aff9a10bdd0f6a51c42e9f78eb"
+    "audit_sha256": "a6eee1202205ab47966135abf3bf5c0aebf024c7a4db6730e5fcfbd3d57c2514",
+    "cases": 9,
+    "archived_candidates_per_case": 110,
+    "archived_case_proposals": 990,
+    "encoded_grid_states_verified": 104
   },
   "waypoint_frames": {
     "fraction_requested": 0.2,
@@ -82,6 +86,6 @@
       "y": "green",
       "z": "blue"
     },
-    "audit_sha256": "5bef60611752282a34d904984ea1f67fd018db4f4908eca7e6c34b262deae941"
+    "audit_sha256": "83fe18cab8d00b989bcf91e241b0ff34fc9da58856e0e53c729b900d15a07d39"
   }
 }
