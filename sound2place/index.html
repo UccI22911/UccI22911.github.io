@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sound2Place learns gentle and stable robotic placement using contact audio rewards shared across simulation and the real world. Accepted to AAAI 2027, Main Technical Track.">
+  <meta name="theme-color" content="#f8f8f4">
+  <title>Sound2Place · AAAI 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#top">Sound2Place<span>ROBOT LEARNING</span></a>
+    <nav aria-label="Research projects">
+      <a href="../">Shared-Grasp Connectivity</a>
+      <a href="../dragweave/">DragWeave</a>
+      <a href="./" aria-current="page">Sound2Place</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">AAAI 2027 <span>·</span> Main Technical Track <span class="accepted">Accepted</span></p>
+        <h1 id="title">Learning gentle and stable robotic placement from contact audio rewards.</h1>
+        <p class="lead">Listen to the contact.<br>Learn how to place.</p>
+        <p class="authors">Chenyu Wang, Yidi Li, <strong>Liang Qin</strong>, Yi Shi, Yanwen Guo, Dimitrios Kanoulas, Weiwei Wan, Kensuke Harada</p>
+        <a class="button" href="#overview">Explore the approach <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-figure">
+        <button type="button" class="figure-open" aria-label="Enlarge the Sound2Place overview" hidden><img src="overview.png" width="900" height="760" alt="Sound2Place motivation: impact, rocking and toppling produce different contact audio; the same audio reward guides learning in simulation and real-world adaptation."></button>
+        <img class="figure-fallback" src="overview.png" width="900" height="760" alt="Sound2Place motivation: contact audio captures impact and settling, with a shared reward for simulation and real-world learning.">
+        <figcaption>Sound2Place overview, from Figure 1 of the manuscript.</figcaption>
+      </figure>
+    </section>
+    <section class="overview wrap" id="overview" aria-labelledby="overview-title">
+      <div><p class="eyebrow">Research overview</p><h2 id="overview-title">A good final pose is only part of a good placement.</h2></div>
+      <div class="overview-copy"><p>A placement can reach its target yet still involve a hard impact, repeated contacts or prolonged rocking. These brief dynamics can be difficult to assess from vision alone, especially when the object is occluded.</p><p>Sound2Place uses contact audio as a shared reward interface for learning gentle and stable placement. ReCAudio generates reward-consistent contact waveforms in simulation; real microphone recordings provide the same reward during real-world residual adaptation.</p></div>
+    </section>
+    <section class="signals wrap" aria-labelledby="signals-title">
+      <p class="eyebrow">What contact audio reveals</p><h2 id="signals-title">From the first impact to the final settling.</h2>
+      <div class="signal-grid">
+        <article><span class="number">01 / IMPACT</span><h3>How hard was contact?</h3><p>Impact loudness helps evaluate whether the initial contact was gentle.</p></article>
+        <article><span class="number">02 / EVENTS</span><h3>Did it bounce or collide again?</h3><p>The number of valid contact events captures repeated contacts after release.</p></article>
+        <article><span class="number">03 / SETTLING</span><h3>Did the object settle?</h3><p>Tail acoustic energy captures sustained post-contact activity.</p></article>
+      </div>
+    </section>
+    <section class="learning wrap" aria-labelledby="learning-title">
+      <div><p class="eyebrow">The learning pipeline</p><h2 id="learning-title">One reward interface.<br>Two environments.</h2></div>
+      <ol class="pipeline">
+        <li><h3>Generate contact audio</h3><p>ReCAudio preserves reward-relevant timing and loudness in simulated contact waveforms.</p></li>
+        <li><h3>Learn gentle, then stable placement</h3><p>The policy progressively gains control over more action dimensions while keeping the reward formulation unchanged.</p></li>
+        <li><h3>Adapt with real microphone feedback</h3><p>A bounded residual policy adapts on the real robot using the same contact-audio reward.</p></li>
+      </ol>
+    </section>
+    <section class="publication wrap" aria-labelledby="publication-title">
+      <p class="eyebrow">Publication</p><h2 id="publication-title">Sound2Place</h2>
+      <p class="paper-title">Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards</p>
+      <p>Chenyu Wang, Yidi Li, Liang Qin, Yi Shi, Yanwen Guo, Dimitrios Kanoulas, Weiwei Wan, Kensuke Harada</p>
+      <p class="venue">The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)<br>Main Technical Track · Accepted</p>
+      <p class="availability">Paper and project materials will be linked here when publicly available.</p>
+    </section>
+  </main>
+  <footer class="wrap"><span>Sound2Place · AAAI 2027</span><a href="../">← Shared-Grasp Connectivity</a></footer>
+  <dialog aria-labelledby="figure-title">
+    <div class="dialog-toolbar"><h2 id="figure-title">Sound2Place overview</h2><form method="dialog"><button type="submit" autofocus>Close ×</button></form></div>
+    <img src="overview.png" width="900" height="760" alt="Full-size Sound2Place overview from Figure 1.">
+  </dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>
