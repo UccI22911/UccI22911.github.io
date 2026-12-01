@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "d514c6f892f919b777ac06c9c2a0b36401c27d066067f4429eb21ca7ad5a1899",
   "manuscript_tex_sha256": "5dba502fd40e8bd55c1882eed1d0f78a1fe824f6e4b197459c1f57d6c352be08",
-  "video_version": "v13",
-  "video_sha256": "a855869bbc09bfdba4613452a74c9d771f6edb22e28921f92d935057cb711b0c",
+  "video_version": "v14",
+  "video_sha256": "9bd00f902581c7552c88be15b660ddcc121b02178001ef57301d03d6cc76e5b1",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -19,9 +19,9 @@
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "c26b99acbb2ddbf312fa29f3d0b28262e07b2bb50b38acad814a33bf64bcad11",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
-    "assets/images/video-poster.jpg": "066472862b189ade451b2070d6ebfbfa14e0117dfe0a61463799d6d9b70f0487",
+    "assets/images/video-poster.jpg": "1299595736bce18c9a844f3c4cd4b1c5600951d182ff7943a5c9933119297950",
     "assets/images/fig01_drag_trajectory.jpg": "5723dea28230151d510735a03f7e29c281d6b7cd31365ebbe724adfe38b40278",
-    "assets/images/optimization-poster.jpg": "f41e5164818d938f53aabbe90fe03c16b333c2b5b13af633495650a46283799d",
+    "assets/images/optimization-poster.jpg": "4fbcb5a4ade7b3f5273e2a75ccd37ba512395baa9a3840f52f67112ff25f1de8",
     "assets/images/web_motivation_refinement.jpg": "28deb6f37a5d9e8624a095dc2219012d2d9156e4cce349765a9eefe199821a2a",
     "assets/images/fig06_deformation_budget.jpg": "d4eb1a3961ad43aa282a487f4c352606e81c62f451894958abdce89114ed9249",
     "assets/images/fig09_parameter_sensitivity.jpg": "1c940b61d22b147fca972b9d916bc8dc1e4b630140e9bb070c1039a86c1da0f5",
@@ -36,10 +36,10 @@
     "assets/images/failure-poster.jpg": "da341d1cddd8ec5bc85df7ee2e2456581e07a8b709c9e7348b93246218a27fa2",
     "assets/images/fig06_trajectory_examples.jpg": "00e37ad89ba8912d305245854c8ec478732253ba03024dafaa2832795ec9895d",
     "assets/video/repair.mp4": "2107380037051f565ce8001bb1280fd57eeb92e33ad4fcc9fd94e4ea8b69df39",
-    "assets/video/optimization.mp4": "e8d8d0fdcdb166a486e63340aa1db64764db2ace65934d219ae3015c3118c372",
+    "assets/video/optimization.mp4": "c5b195e43fd8ae40491df9afba501b4eb06fe216187fd3a7dc54743d17045439",
     "assets/video/failure.mp4": "98879d916b9b0fe8a13125034e65dbfc7e703a318a99767cab622a8fb2b888b3",
     "assets/video/refinement.mp4": "15503dff5635773795942f642da26bf2aeb3fff95ba9f7da894b4f805f889a1b",
-    "assets/video/supplementary.mp4": "a855869bbc09bfdba4613452a74c9d771f6edb22e28921f92d935057cb711b0c",
+    "assets/video/supplementary.mp4": "9bd00f902581c7552c88be15b660ddcc121b02178001ef57301d03d6cc76e5b1",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "6425f9ed16ba0a3eb619e8bd6b1a5390a620008ff35d8295863e9f577d9fd8bc",
@@ -61,5 +61,13 @@
     "source": "Current manuscript equation environments",
     "mathematical_terms_unchanged": true,
     "display_line_breaks_adapted": true
+  },
+  "population_controls": {
+    "archived_candidates": 110,
+    "generations": 11,
+    "population_size": 10,
+    "display": "Blue current generation, orange best-so-far. Green global Top-10 and orange verified choice at selection.",
+    "fixed_endpoints": true,
+    "audit_sha256": "6b2a2fef0b2a4d414d1158ca729fc1c3bcaf9e68a78ac6720922b7eb5cb3a5f0"
   }
 }
