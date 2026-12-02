@@ -1,7 +1,7 @@
 {
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
-  "paper_sha256": "ead3b11436bca15f27dff0077a96396e6219f0d35f57c29bcac22c869828600c",
-  "manuscript_tex_sha256": "3ba627a1a4182a3dcb1a224381a677d315142d3f938c666f867344b7aa9fe9cc",
+  "paper_sha256": "e49174d664792f8c345dce4bffbbf883d1707e7086c8b52565f856e5a9de2080",
+  "manuscript_tex_sha256": "8d4b6bacb8644456df9bf39f557c638811f0041970628635cf211abaf758de7b",
   "video_version": "v20",
   "video_sha256": "80aca75d7722115c7224b6c8528c134395a42d2cd26f13e892ced40d4f5e3223",
   "table_rows": 8,
@@ -15,7 +15,7 @@
     "selection": "\\tau^\\star=\\lexmin\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau))."
   },
   "assets": {
-    "assets/paper.pdf": "ead3b11436bca15f27dff0077a96396e6219f0d35f57c29bcac22c869828600c",
+    "assets/paper.pdf": "e49174d664792f8c345dce4bffbbf883d1707e7086c8b52565f856e5a9de2080",
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "bde8f5e94faab93ed7c45c5cfc8b7d18d69a86e997971dd036b5858fb467097a",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
@@ -121,5 +121,8 @@
   "video_opening_complete_recording": true,
   "video_opening_source_duration_s": 10.8,
   "video_downstream_time_shift_s": 6.6,
-  "video_narration_content_unchanged": true
+  "video_narration_content_unchanged": true,
+  "manuscript_abstract_structure": "Background, motivation, method, results",
+  "manuscript_abstract_words": 155,
+  "manuscript_abstract_characters": 1028
 }
