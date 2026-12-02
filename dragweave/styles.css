@@ -448,3 +448,5 @@ footer p, footer a:last-child { color: var(--muted); font-size: .8125rem; }
   .algorithm-concepts img[src$="sequence-prior.svg"] { min-width: 420px; }
 }
 .algorithm-notation { color: var(--muted); font-size: .9375rem; line-height: 1.7; margin: -10px 0 28px; max-width: 960px; }
+
+.review-status { color: var(--green); font-size: .9375rem; font-weight: 550; margin: -8px auto 22px; line-height: 1.6; }
