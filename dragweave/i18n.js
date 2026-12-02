@@ -357,7 +357,7 @@
   "How the formulas fit together": "公式之间的计算关系",
   "Generate a path": "生成轨迹",
   "Keep both endpoints fixed. Vary three interior spline controls and resample the path into waypoints.": "固定起点与终点，调整三个内部样条控制点，再将轨迹重采样为路点。",
-  "Learn local support": "预测局部可行性",
+  "Predict node support": "预测节点可行性",
   "The branch-aware EBM assigns a cost to each pose–grasp–IK node. The reference prior favors fewer releases.": "考虑分支的 EBM 为每个物体位姿–抓取–IK 节点赋予代价。参考先验偏好更少的释放。",
   "Search and shortlist": "搜索与生成短名单",
   "Use SoftDP scores to update CMA-ES. Keep the global Top-10 of the 110 evaluated proposals.": "使用 SoftDP 评分更新 CMA-ES，并从全部 110 条候选中保留全局 Top-10。",
