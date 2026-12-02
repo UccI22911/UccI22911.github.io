@@ -387,3 +387,37 @@ html[lang="zh-CN"] .figure-guide dd, html[lang="zh-CN"] .panel-copy p { line-hei
   .brand { font-size: 1rem; }
   .brand svg { width: 24px; height: 24px; }
 }
+
+/* Always-visible formulas, linked to the actual search and verification order. */
+.equations { display: block; }
+.equation-intro { position: static; max-width: 790px; }
+.equation-intro h3 br { display: none; }
+.math-workflow { margin: 36px 0 32px; }
+.math-workflow > h4 { font-size: 1.15rem; margin-bottom: 20px; }
+.math-flow { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 18px; padding: 0; margin: 0; list-style: none; }
+.math-flow > li { position: relative; min-width: 0; padding: 20px 17px; border: 1px solid var(--line); border-radius: 12px; background: #f7fbfa; }
+.math-flow > li:nth-child(n+4) { background: #f8fafc; }
+.math-flow > li:not(:last-child)::after { content: '→'; position: absolute; right: -16px; top: 26px; color: var(--green); font-size: 18px; }
+.math-step { display: block; color: var(--green); font-size: .875rem; font-weight: 700; margin-bottom: 18px; }
+.math-flow h5 { font-size: 1rem; line-height: 1.4; margin: 0 0 12px; }
+.math-flow p { color: var(--muted); font-size: 1rem; line-height: 1.6; margin: 0; }
+.math-loop { color: var(--green); background: #edf6f3; border-left: 3px solid var(--green); padding: 16px 20px; font-size: 1rem; line-height: 1.6; margin: 18px 0 0; }
+.equation-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.equation-card { min-width: 0; padding: 26px; border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 110px; }
+.equation-card h4 { font-size: 1.15rem; line-height: 1.4; margin-bottom: 24px; }
+.equation-card .equation-role { color: var(--green); font-size: .875rem; font-weight: 600; margin-bottom: 9px; }
+.equation-card .math-scroll { padding-bottom: 20px; }
+.equation-card p { font-size: 1rem; }
+.equation-card > p:last-child { margin-bottom: 0; }
+@media (max-width: 1000px) {
+  .math-flow { grid-template-columns: 1fr; gap: 14px; }
+  .math-flow > li { padding: 20px 22px 20px 72px; }
+  .math-step { position: absolute; left: 22px; top: 22px; margin: 0; }
+  .math-flow > li:not(:last-child)::after { content: '↓'; right: auto; left: 29px; top: auto; bottom: -18px; z-index: 1; }
+  .math-flow h5 { margin-bottom: 7px; }
+}
+@media (max-width: 760px) {
+  .equation-list { grid-template-columns: 1fr; gap: 18px; }
+  .equation-card { padding: 22px 18px; }
+  .math-loop { padding: 15px 18px; }
+}

@@ -274,7 +274,6 @@
   "110 proposals · global Top-10 verification · 3 seeds": "110 条候选 · 全局 Top-10 验证 · 三个种子",
   "Timing hardware": "计时硬件",
   "Intel Core Ultra 7 265K · NVIDIA RTX A6000": "Intel Core Ultra 7 265K · NVIDIA RTX A6000",
-  "This release contains the project page, media and table data. Algorithm source, checkpoints and training datasets are not included in this website repository.": "本次发布包含项目页面、媒体和表格数据。此网站仓库尚未包含算法源码、模型检查点及训练数据。",
   "Asset and result provenance": "资源与结果来源记录",
   "A research companion for connectivity-driven drag trajectory optimization.": "连通性驱动拖动轨迹优化的研究配套网站。",
   "Website license": "网站许可证",
@@ -352,7 +351,28 @@
   "Pitcher · Repair · Robot execution": "水壶 · 修复 · 实机执行",
   "Bottle · Refinement · Optimization": "瓶子 · 细化 · 优化",
   "Bottle · Refinement · Robot execution": "瓶子 · 细化 · 实机执行",
-  "Anonymous Authors": "匿名作者"
+  "Anonymous Authors": "匿名作者",
+  "This release contains the project page, media and table data. Algorithm source, checkpoints and training datasets are not included in this website repository.": "本次发布包含项目页面、媒体和表格数据。此网站仓库尚未包含算法源码、模型检查点及训练数据。",
+  "Follow the computation from a candidate object path to the accepted trajectory. A shared low-release prior connects the learned search score to the hard connectivity score.": "沿着计算流程，从候选物体轨迹走到最终接受的轨迹。统一的低释放先验将学习式搜索评分与硬连通性评分联系起来。",
+  "How the formulas fit together": "公式之间的计算关系",
+  "Generate a path": "生成轨迹",
+  "Keep both endpoints fixed. Vary three interior spline controls and resample the path into waypoints.": "固定起点与终点，调整三个内部样条控制点，再将轨迹重采样为路点。",
+  "Learn local support": "预测局部可行性",
+  "The branch-aware EBM assigns a cost to each pose–grasp–IK node. The reference prior favors fewer releases.": "考虑分支的 EBM 为每个物体位姿–抓取–IK 节点赋予代价。参考先验偏好更少的释放。",
+  "Search and shortlist": "搜索与生成短名单",
+  "Use SoftDP scores to update CMA-ES. Keep the global Top-10 of the 110 evaluated proposals.": "使用 SoftDP 评分更新 CMA-ES，并从全部 110 条候选中保留全局 Top-10。",
+  "Verify the graph": "硬检查与图验证",
+  "Check IK, collisions and transfer continuity. HGDP computes minimum releases and hard connectivity.": "检查 IK、碰撞与转移连续性，再由 HGDP 计算最少释放次数和硬连通性评分。",
+  "Select and plan": "选择轨迹与运动规划",
+  "Choose fewer releases first, then the lower hard score. Plan full motions and densely check the drag.": "先选择释放次数更少的轨迹，再比较硬评分。随后规划完整运动，并对拖动过程进行密集检查。",
+  "Search loop: CMA-ES updates the free controls and repeats steps 1–3. Hard graph verification follows global shortlisting.": "搜索循环：CMA-ES 更新自由控制点，重复步骤 1–3。完成全局短名单选择后，再进行硬图验证。",
+  "Shared prior · search and verification": "统一先验 · 搜索与验证共用",
+  "Local prediction · step 2": "局部预测 · 步骤 2",
+  "Search objective · step 3": "搜索目标 · 步骤 3",
+  "Graph feasibility · step 4": "图可行性 · 步骤 4",
+  "Checked connectivity · step 4": "硬检查后的连通性 · 步骤 4",
+  "Acceptance rule · step 5": "最终接受规则 · 步骤 5",
+  "If no candidate is graph-valid, the run returns unrepaired.": "若没有图有效的候选，则返回未修复。"
 };
   const normalize = value => value.replace(/\s+/g, ' ').trim();
   const mapped = value => Object.prototype.hasOwnProperty.call(zh, normalize(value));
