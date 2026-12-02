@@ -150,7 +150,7 @@
   "website_languages": [
     "en"
   ],
-  "website_layout": "Plain white research project page with original paper figures and PDF excerpts. Algorithm 1 alongside unboxed mathematical definitions.",
+  "website_layout": "White research project page. Each illustration is paired with adjacent explanatory prose. Dense manuscript table and complete Figure 6 use capped full-width layouts with panel-by-panel reading notes. Algorithm 1 remains beside the mathematical definitions.",
   "algorithm_formula_sources": {
     "spline-controls": [
       "eq:control_scale"
