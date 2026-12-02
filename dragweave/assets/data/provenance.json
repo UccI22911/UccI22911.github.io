@@ -1,7 +1,7 @@
 {
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
-  "paper_sha256": "1c5fac3cd95bb6ce5a0c8774b947310bf723344ccf2e799d147f5574212cdb2d",
-  "manuscript_tex_sha256": "06689f67a905e2b5f9633a7389b62c86239cd588817b9f3b42856070f4f04a96",
+  "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
+  "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
   "video_version": "v20",
   "video_sha256": "80aca75d7722115c7224b6c8528c134395a42d2cd26f13e892ced40d4f5e3223",
   "table_rows": 8,
@@ -12,10 +12,10 @@
     "connectivity": "\\begin{aligned}\nJ_{\\rm hgdp}(\\tau)\n&=-\\log\\sum_{z\\in\\mathcal T_L}P_0(z)V_\\tau(z)\\\\[3pt]&=-\\log\\sum_{r=0}^{M}S_r.\n\\end{aligned}",
     "node-cost": "c(\\mathbf{v}_{l,k,b})=\\psi\\!\\left(\\alpha_e(E_\\phi(\\mathbf T_l,\\boldsymbol g_k,b)-h_e)/t_e\\right),",
     "surrogate": "J_{\\rm esdp}(\\tau)=-\\log\\sum_{z\\in\\mathcal T_L}\nP_0(z)\\exp[-\\bar C(z)].",
-    "selection": "\\tau^\\star=\\lexmin\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau))."
+    "selection": "\\tau^\\star\\in\\operatorname*{arg\\,lexmin}\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau))."
   },
   "assets": {
-    "assets/paper.pdf": "1c5fac3cd95bb6ce5a0c8774b947310bf723344ccf2e799d147f5574212cdb2d",
+    "assets/paper.pdf": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "bde8f5e94faab93ed7c45c5cfc8b7d18d69a86e997971dd036b5858fb467097a",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
@@ -44,12 +44,12 @@
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "6425f9ed16ba0a3eb619e8bd6b1a5390a620008ff35d8295863e9f577d9fd8bc",
     "assets/equations/surrogate.svg": "a6f062ae62708cf3c62a0498b406a04698312da9b231e6c09f26051c7a25cc55",
-    "assets/equations/latex-source.zip": "d84112cfa2dee09a67a6a9305cac9cac6e5ce883c65e4a6a5cc58f954995b033",
+    "assets/equations/latex-source.zip": "22e0980e8c9e0cdb63de73f98861f50045285e8e0e3a4f07407b8212e63d5b52",
     "assets/equations/connectivity.svg": "776de5b59feafe869307c2831c12965deb94a353c449cc563f8d4ef54edeaff7",
     "assets/equations/release-prior.svg": "b9feb975eb49313df99865f3fd721bd76e07b322a7ae9567499d1230a46038a0",
     "assets/equations/inline-j-no-branch.svg": "4057916eed777295399985237c8c20fa9963c33411d2b2d83d4b4ff3cc70f1f3",
     "assets/equations/minimum-releases.svg": "0be27a002beddc69e5612229d2ebb9201f772fdd31b213044936b0431941b574",
-    "assets/equations/selection.svg": "10f6b527fce5fb746b4f8cd0e1cc935c36186282ff81b764db6bbe53b8502630",
+    "assets/equations/selection.svg": "176cf92b17114eb9223c1030f8479c11c21df7114dfc93e4892039c6cd3dea90",
     "assets/equations/inline-j-esdp.svg": "389f1a5c4da577667cb475cc431acf3c855f032819e8588c32ba1ee80752de75",
     "assets/equations/inline-j-best.svg": "1c7dbc4e5531a5c6a48ebee7cce115a9a501942ee48fbfe1a0379f87ea0c5404",
     "assets/equations/inline-j-pos.svg": "a417f1dc18ad1a0bc0f9aafda940bb18a62fb8b9f1c29d53e4ceb28c35064917"
@@ -126,5 +126,6 @@
   "manuscript_abstract_words": 155,
   "manuscript_abstract_characters": 1028,
   "manuscript_intro_revision": "Problem, sequence connectivity, planning choices, verification cost, surrogate, evidence",
-  "manuscript_intro_underline_removed": true
+  "manuscript_intro_underline_removed": true,
+  "manuscript_symbol_concept_revision": true
 }
