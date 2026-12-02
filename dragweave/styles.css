@@ -176,12 +176,6 @@ body { background: #fff; }
 .header nav { gap: 24px; font-size: .875rem; }
 .header-actions { display: flex; align-items: center; gap: 22px; flex-shrink: 0; }
 .header-github { font-size: .875rem; }
-.language-toggle { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #d3dedc; border-radius: 999px; padding: 9px 13px; background: #f8faf9; color: #5d6c71; font-size: .875rem; line-height: 1.2; }
-.language-toggle:hover { border-color: var(--green); }
-.language-divider { color: #bdc9c6; }
-.language-en { color: var(--green); font-weight: 750; }
-html[lang="zh-CN"] .language-en { color: #5d6c71; font-weight: 400; }
-html[lang="zh-CN"] .language-zh { color: var(--green); font-weight: 750; }
 .hero { display: block; text-align: center; padding-top: 66px; padding-bottom: 52px; }
 .hero .eyebrow { font-size: .8125rem; letter-spacing: .15em; margin: 0 0 22px; }
 .hero h1 { font-size: clamp(3.6rem, 6.6vw, 5.6rem); line-height: 1; letter-spacing: -.055em; color: var(--green); margin: 0 auto 25px; max-width: none; }
@@ -261,11 +255,6 @@ figcaption { font-size: .9375rem; }
 .repro dd { font-size: 1rem; }
 footer { color: var(--ink); background: #f7f9f8; border-top: 1px solid var(--line); }
 footer p, footer a:last-child { color: var(--muted); font-size: .8125rem; }
-html[lang="zh-CN"] { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
-html[lang="zh-CN"] h2, html[lang="zh-CN"] h3, html[lang="zh-CN"] h4, html[lang="zh-CN"] .project-title { letter-spacing: 0; line-height: 1.45; }
-html[lang="zh-CN"] .project-title { font-size: clamp(1.5rem, 2.4vw, 2rem); }
-html[lang="zh-CN"] .eyebrow { letter-spacing: .09em; }
-html[lang="zh-CN"] .figure-guide dd, html[lang="zh-CN"] .panel-copy p { line-height: 1.85; }
 @media (max-width: 1100px) {
   .objective-tables { grid-template-columns: 1fr; gap: 42px; }
   .objective-table th, .objective-table td { padding: 14px 18px; font-size: 1rem; }
@@ -296,7 +285,6 @@ html[lang="zh-CN"] .figure-guide dd, html[lang="zh-CN"] .panel-copy p { line-hei
   .brand svg { width: 27px; height: 27px; }
   .header-actions { gap: 15px; }
   .header-github { font-size: .875rem; }
-  .language-toggle { padding: 8px 11px; gap: 7px; }
   .wrap { padding-left: 22px; padding-right: 22px; }
   .hero { padding-top: 40px; padding-bottom: 32px; }
   .hero .eyebrow { font-size: .75rem; letter-spacing: .08em; margin-bottom: 20px; }
@@ -373,7 +361,6 @@ html[lang="zh-CN"] .figure-guide dd, html[lang="zh-CN"] .panel-copy p { line-hei
 .hero-motion-control { position: absolute; bottom: 15px; right: 40px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid #d4dfdc; border-radius: 999px; padding: 8px 12px; font-size: .8125rem; line-height: 1.3; color: var(--muted); background: #ffffffdb; }
 .hero-motion-control svg { width: 13px; height: 13px; fill: currentColor; }
 .hero-motion-control:hover { color: var(--green); border-color: var(--green); background: white; }
-.language-toggle { white-space: nowrap; flex-shrink: 0; }
 @media (max-width: 700px) {
   .hero { padding-bottom: 70px; }
   .hero h1 { font-size: clamp(2.2rem,12vw,4.3rem); }

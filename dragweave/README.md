@@ -30,9 +30,7 @@ The title uses a silent, low-opacity 2×2 background: Pitcher repair in the firs
 
 The foreground optimization preview and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. Ranking, repair and refinement tables are all visible without JavaScript. Every tied row maximum is marked.
 
-## Languages and reading order
-
-Use the header’s EN / 中文 button to switch the interface, method explanations, experiment guides, tables and accessibility descriptions between English and Simplified Chinese. The browser remembers the last explicit choice locally. Switching does not reload the page or reset video playback or the selected method stage. English is the default when no preference is saved. The reviewed dictionary and dependency-free runtime are included in `i18n.js`.
+## Reading order
 
 The centered project title leads directly into the complete film. Motivation, method and matched robot demonstrations precede the quantitative studies. Original LaTeX equations, figure labels, video narration and burned-in subtitles retain their manuscript versions.
 

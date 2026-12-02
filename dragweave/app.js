@@ -5,7 +5,7 @@ tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>selectTab(tab));tab.
 const mainVideo=document.querySelector('#main-video');
 document.querySelectorAll('[data-seek]').forEach(button=>button.addEventListener('click',()=>{const seek=()=>{mainVideo.currentTime=Number(button.dataset.seek);mainVideo.play().catch(()=>{});};if(mainVideo.readyState>=1)seek();else{mainVideo.addEventListener('loadedmetadata',seek,{once:true});mainVideo.load();}mainVideo.scrollIntoView({block:'center',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}));
 const hero=document.querySelector('#hero-video'),heroButton=document.querySelector('#hero-play');
-heroButton.addEventListener('click',()=>{if(hero.paused)hero.play().catch(()=>{});else hero.pause();});function updateHeroButton(){const label=hero.paused?'Play preview':'Pause preview';heroButton.textContent=window.DragWeaveI18n?.t(label)||label;}hero.addEventListener('play',updateHeroButton);hero.addEventListener('pause',updateHeroButton);document.addEventListener('dragweave:languagechange',()=>{updateHeroButton();if(dialog.open&&figureTrigger)dialog.querySelector('img').alt=figureTrigger.querySelector('img').alt;});updateHeroButton();
+heroButton.addEventListener('click',()=>{if(hero.paused)hero.play().catch(()=>{});else hero.pause();});function updateHeroButton(){const label=hero.paused?'Play preview':'Pause preview';heroButton.textContent=label;}hero.addEventListener('play',updateHeroButton);hero.addEventListener('pause',updateHeroButton);updateHeroButton();
 // Explicit playback avoids downloading and animating the hero for every visitor.
 const dialog=document.querySelector('#figure-dialog');let figureTrigger=null;
 document.querySelectorAll('[data-zoom]').forEach(button=>button.addEventListener('click',()=>{figureTrigger=button;const source=button.querySelector('img');dialog.querySelector('img').src=button.dataset.zoom;dialog.querySelector('img').alt=source.alt;dialog.showModal();}));
@@ -19,9 +19,8 @@ const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
 let backgroundPaused=reducedMotion.matches;
 function updateBackgroundControl(){
   const label=backgroundPaused?'Play background':'Pause background';
-  const translated=window.DragWeaveI18n?.t(label)||label;
-  backgroundControl.querySelector('span').textContent=translated;
-  backgroundControl.setAttribute('aria-label',translated);
+  backgroundControl.querySelector('span').textContent=label;
+  backgroundControl.setAttribute('aria-label',label);
   backgroundControl.querySelector('path').setAttribute('d',backgroundPaused?'M6 3l11 7-11 7z':'M6 4h3v12H6zM12 4h3v12h-3z');
 }
 function updateBackgroundPlayback(){
@@ -40,6 +39,5 @@ function updateBackgroundPlayback(){
 }
 backgroundControl.addEventListener('click',()=>{backgroundPaused=!backgroundPaused;updateBackgroundPlayback();});
 document.addEventListener('visibilitychange',updateBackgroundPlayback);
-document.addEventListener('dragweave:languagechange',updateBackgroundControl);
 reducedMotion.addEventListener('change',()=>{backgroundPaused=reducedMotion.matches;updateBackgroundPlayback();});
 updateBackgroundPlayback();

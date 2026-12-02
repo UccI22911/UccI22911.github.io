@@ -148,8 +148,7 @@
   "manuscript_intro_underline_removed": true,
   "manuscript_symbol_concept_revision": true,
   "website_languages": [
-    "en",
-    "zh-CN"
+    "en"
   ],
   "website_layout": "Centered paper title and video overview, followed by motivation, method, robot demonstrations and quantitative studies. All three proposal-objective tables are simultaneously visible.",
   "hero_background": {
