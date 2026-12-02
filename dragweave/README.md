@@ -24,7 +24,13 @@ Then open http://localhost:8080/. Opening `index.html` directly also works. Equa
 - Manuscript-grounded reading guides beside the conceptual figures and all six experimental figure studies, with shared setup and direct study navigation.
 - Asset hashes and manuscript/video provenance in `assets/data/provenance.json`.
 
-The hero and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. Ranking, repair and refinement tables are all visible without JavaScript. Every tied row maximum is marked.
+The optimization preview and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. Ranking, repair and refinement tables are all visible without JavaScript. Every tied row maximum is marked.
+
+## Languages and reading order
+
+Use the header’s EN / 中文 button to switch the interface, method explanations, experiment guides, tables and accessibility descriptions between English and Simplified Chinese. The browser remembers the last explicit choice locally. Switching does not reload the page or reset video playback or the selected method stage. English is the default when no preference is saved. The reviewed dictionary and dependency-free runtime are included in `i18n.js`.
+
+The centered project title and resource links lead directly into the complete film. Motivation, method and matched robot demonstrations precede the quantitative studies. Original LaTeX equations, figure labels, video narration and burned-in subtitles retain their manuscript versions.
 
 ## Scientific scope
 

@@ -127,5 +127,10 @@
   "manuscript_abstract_characters": 1028,
   "manuscript_intro_revision": "Problem, sequence connectivity, planning choices, verification cost, surrogate, evidence",
   "manuscript_intro_underline_removed": true,
-  "manuscript_symbol_concept_revision": true
+  "manuscript_symbol_concept_revision": true,
+  "website_languages": [
+    "en",
+    "zh-CN"
+  ],
+  "website_layout": "Centered paper title and video overview, followed by motivation, method, robot demonstrations and quantitative studies. All three proposal-objective tables are simultaneously visible."
 }
