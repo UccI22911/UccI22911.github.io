@@ -34,7 +34,7 @@ The foreground optimization preview and excerpts start paused. Use the controls 
 
 Use the header’s EN / 中文 button to switch the interface, method explanations, experiment guides, tables and accessibility descriptions between English and Simplified Chinese. The browser remembers the last explicit choice locally. Switching does not reload the page or reset video playback or the selected method stage. English is the default when no preference is saved. The reviewed dictionary and dependency-free runtime are included in `i18n.js`.
 
-The centered project title and resource links lead directly into the complete film. Motivation, method and matched robot demonstrations precede the quantitative studies. Original LaTeX equations, figure labels, video narration and burned-in subtitles retain their manuscript versions.
+The centered project title leads directly into the complete film. Motivation, method and matched robot demonstrations precede the quantitative studies. Original LaTeX equations, figure labels, video narration and burned-in subtitles retain their manuscript versions.
 
 ## Scientific scope
 
