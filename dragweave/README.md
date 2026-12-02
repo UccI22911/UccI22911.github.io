@@ -24,7 +24,9 @@ Then open http://localhost:8080/. Opening `index.html` directly also works. Equa
 - Manuscript-grounded reading guides beside the conceptual figures and all six experimental figure studies, with shared setup and direct study navigation.
 - Asset hashes and manuscript/video provenance in `assets/data/provenance.json`.
 
-The optimization preview and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. Ranking, repair and refinement tables are all visible without JavaScript. Every tied row maximum is marked.
+The title uses a silent, low-opacity 2×2 background: Pitcher repair in the first row and Bottle refinement in the second. Each row pairs the archived optimization with its user-matched first robot sequence. The four lightweight clips total about 0.4 MB. A pause button, reduced-motion preference, foreground playback and offscreen visibility control background motion. The author line remains anonymous.
+
+The foreground optimization preview and excerpts start paused. Use the controls to play. Chapter buttons seek the full film. Figure buttons open enlarged views. Method tabs support arrow keys, Home and End. Ranking, repair and refinement tables are all visible without JavaScript. Every tied row maximum is marked.
 
 ## Languages and reading order
 

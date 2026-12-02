@@ -361,3 +361,29 @@ html[lang="zh-CN"] .figure-guide dd, html[lang="zh-CN"] .panel-copy p { line-hei
   .objective-table table { min-width: 360px; }
   .table-scroll-hint { display: block; font-size: .875rem; color: var(--muted); margin: -6px 0 24px; }
 }
+
+/* Two matched optimization/robot pairs behind the anonymous paper title. */
+.hero { position: relative; isolation: isolate; overflow: hidden; padding-bottom: 76px; }
+.project-authors { font-size: 1rem; font-weight: 550; letter-spacing: .025em; color: var(--muted); margin: -4px auto 20px; line-height: 1.6; }
+.hero-background { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(2,minmax(0,1fr)); gap: 8px 14px; pointer-events: none; opacity: .44; }
+.hero-background-cell { position: relative; min-height: 0; min-width: 0; overflow: hidden; }
+.hero-background-cell video { width: 100%; height: 100%; min-height: 0; min-width: 0; max-height: 100%; object-fit: cover; object-position: center; filter: saturate(.8); }
+.hero-background-cell > span { position: absolute; left: 14px; bottom: 12px; color: #314d54; background: #ffffffe6; padding: 4px 7px; border-radius: 5px; font-size: .75rem; line-height: 1.4; }
+.hero-background::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,#fff 0%,#ffffff00 16%,#ffffff00 80%,#fff 100%),radial-gradient(ellipse at center,#fffffff2 0%,#ffffffb8 34%,#ffffff14 95%); }
+.hero-motion-control { position: absolute; bottom: 15px; right: 40px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid #d4dfdc; border-radius: 999px; padding: 8px 12px; font-size: .8125rem; line-height: 1.3; color: var(--muted); background: #ffffffdb; }
+.hero-motion-control svg { width: 13px; height: 13px; fill: currentColor; }
+.hero-motion-control:hover { color: var(--green); border-color: var(--green); background: white; }
+.language-toggle { white-space: nowrap; flex-shrink: 0; }
+@media (max-width: 700px) {
+  .hero { padding-bottom: 70px; }
+  .hero h1 { font-size: clamp(2.2rem,12vw,4.3rem); }
+  .hero-background { gap: 6px; opacity: .3; }
+  .hero-background-cell > span { left: 4px; bottom: 8px; padding: 3px 5px; max-width: calc(100% - 8px); }
+  .hero-background::after { background: linear-gradient(180deg,#fff 0%,#ffffff99 14%,#ffffffbf 48%,#ffffff99 82%,#fff 100%); }
+  .hero-motion-control { right: 22px; }
+}
+@media (max-width: 360px) {
+  .header { column-gap: 10px; }
+  .brand { font-size: 1rem; }
+  .brand svg { width: 24px; height: 24px; }
+}

@@ -52,7 +52,15 @@
     "assets/equations/selection.svg": "176cf92b17114eb9223c1030f8479c11c21df7114dfc93e4892039c6cd3dea90",
     "assets/equations/inline-j-esdp.svg": "389f1a5c4da577667cb475cc431acf3c855f032819e8588c32ba1ee80752de75",
     "assets/equations/inline-j-best.svg": "1c7dbc4e5531a5c6a48ebee7cce115a9a501942ee48fbfe1a0379f87ea0c5404",
-    "assets/equations/inline-j-pos.svg": "a417f1dc18ad1a0bc0f9aafda940bb18a62fb8b9f1c29d53e4ceb28c35064917"
+    "assets/equations/inline-j-pos.svg": "a417f1dc18ad1a0bc0f9aafda940bb18a62fb8b9f1c29d53e4ceb28c35064917",
+    "assets/images/hero-bottle-refine-opt.jpg": "9712ec84f8a0b1aaba05adf7fc0b44d5aca1621b90e5ae04703c02a4796dbff9",
+    "assets/images/hero-pitcher-repair-robot.jpg": "a5e449aa08ce937829b6d049a9a0ddb1138d313d9f383a0c915fcd804d16eea8",
+    "assets/images/hero-bottle-refine-robot.jpg": "39c8fad1d243b5782e1e31519853b2f1abd175ae5886e68c3dd979a0c49e0a0c",
+    "assets/images/hero-pitcher-repair-opt.jpg": "6f1921531b06de5e4702ef2ce3a342f7f9a4efc72220428859fce9a611dbdcbd",
+    "assets/video/hero-bottle-refine-robot.mp4": "b60a57c4556bcee1b0c57860944aa77541d591bde2a2faea856b23c6fa39a7e0",
+    "assets/video/hero-pitcher-repair-robot.mp4": "14b89648cda6e4c5cbc891c7642e8df7d4397ea10e4fac7963a26674288a35e6",
+    "assets/video/hero-pitcher-repair-opt.mp4": "dad3868cfb8799cdb7c7abc308ebb482404bf7fb63f376457518d7d4646cfeec",
+    "assets/video/hero-bottle-refine-opt.mp4": "9180bf60c983d65d25b7b4b5ac44a6f5713691cb2dddf9a45ec25c990fd6f2b6"
   },
   "formula_renderer": {
     "engine": "pdflatex",
@@ -132,5 +140,39 @@
     "en",
     "zh-CN"
   ],
-  "website_layout": "Centered paper title and video overview, followed by motivation, method, robot demonstrations and quantitative studies. All three proposal-objective tables are simultaneously visible."
+  "website_layout": "Centered paper title and video overview, followed by motivation, method, robot demonstrations and quantitative studies. All three proposal-objective tables are simultaneously visible.",
+  "hero_background": {
+    "layout": "2x2, each row pairs optimization on the left with its matched robot execution on the right",
+    "muted": true,
+    "pairs": [
+      {
+        "object": "Pitcher",
+        "kind": "repair",
+        "sequence": 1,
+        "preset": "c0_pt_repair",
+        "task_id": "372735a6efdb98e7",
+        "mode": "@0:g3/f2",
+        "files": [
+          "assets/video/hero-pitcher-repair-opt.mp4",
+          "assets/video/hero-pitcher-repair-robot.mp4"
+        ],
+        "optimization_display_speed": "Retimed to the paired recording length for decorative playback only",
+        "robot_speed": "1x source speed, rounded to the nearest output frame"
+      },
+      {
+        "object": "Bottle",
+        "kind": "refinement",
+        "sequence": 1,
+        "preset": "c0_bt_refine",
+        "task_id": "49d307dbe0d0d37c",
+        "mode": "@0:g7/f2",
+        "files": [
+          "assets/video/hero-bottle-refine-opt.mp4",
+          "assets/video/hero-bottle-refine-robot.mp4"
+        ],
+        "optimization_display_speed": "Retimed to the paired recording length for decorative playback only",
+        "robot_speed": "1x source speed, rounded to the nearest output frame"
+      }
+    ]
+  }
 }

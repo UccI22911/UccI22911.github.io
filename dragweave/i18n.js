@@ -348,7 +348,14 @@
   "One object path. Many grasp–IK sequences. Energy-based SoftDP, CMA-ES, and graph-verified trajectory selection.": "一条物体轨迹，多种抓取–IK 序列。结合基于能量的 SoftDP、CMA-ES 与图验证进行轨迹选择。",
   "The film includes 23 matched simulation–robot sequence demonstrations across nine cases. The numbered grasp/IK labels are local display aliases. These recordings illustrate physical behavior, while the quantitative benchmark is evaluated in simulation.": "视频包含九个案例中的 23 组仿真–实机配对序列演示。抓取与 IK 的编号是局部展示标记。这些录像展示实机行为，定量基准在仿真中评估。",
   "English narration & subtitles · 2 min 51 s": "英语旁白与字幕 · 2 分 51 秒",
-  "Swipe horizontally to read each table.": "可横向滑动查看完整表格。"
+  "Swipe horizontally to read each table.": "可横向滑动查看完整表格。",
+  "Pause background": "暂停背景视频",
+  "Play background": "播放背景视频",
+  "Pitcher · Repair · Optimization": "水壶 · 修复 · 优化",
+  "Pitcher · Repair · Robot execution": "水壶 · 修复 · 实机执行",
+  "Bottle · Refinement · Optimization": "瓶子 · 细化 · 优化",
+  "Bottle · Refinement · Robot execution": "瓶子 · 细化 · 实机执行",
+  "Anonymous Authors": "匿名作者"
 };
   const normalize = value => value.replace(/\s+/g, ' ').trim();
   const mapped = value => Object.prototype.hasOwnProperty.call(zh, normalize(value));
