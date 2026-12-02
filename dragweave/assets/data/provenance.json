@@ -241,5 +241,17 @@
       "dpi": 360,
       "sha256": "ca44494cafe13a14085294ccdd4c75049dabd29b20141715c92909a71d534280"
     }
+  },
+  "title_background": {
+    "presentation": "Semi-transparent 2x2 matched optimization and robot-execution clips",
+    "rows": [
+      "Pitcher repair, sequence 1",
+      "Bottle refinement, sequence 1"
+    ],
+    "muted": true,
+    "loop": true,
+    "pause_control": true,
+    "reduced_motion_respected": true,
+    "foreground_players_independent": true
   }
 }

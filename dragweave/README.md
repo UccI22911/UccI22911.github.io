@@ -20,6 +20,8 @@ The page presents the supplementary film, manuscript abstract, original figures,
 
 Illustrations and most result figures use a two-column layout with an adjacent explanation of the comparison and finding. The portrait motivation figure has a smaller display size. The dense table and complete verification figure retain wider layouts, followed by notes explaining their panel groups. On narrow screens, explanatory text precedes each figure. Every figure opens at full resolution.
 
+The title background is a silent, semi-transparent 2x2 grid. Pitcher repair and Bottle refinement each pair optimization with the matching robot execution. Background motion has its own pause control, respects reduced-motion preferences and does not pause foreground videos.
+
 The mathematical expressions are compiled with LaTeX and included as outlined SVG. Their sources are downloadable. Table I values are also available as CSV and JSON. The optimization replays and robot videos retain their approved footage, narration, subtitles and timing. All nine native video players can play independently and simultaneously. Figures open at their original resolution.
 
 The two paired examples show Pitcher repair and Bottle refinement. In each, the optimization is paired with robot sequence 1. The complete film contains 23 matched simulation/robot sequences across nine cases.
