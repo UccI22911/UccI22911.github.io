@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "ead3b11436bca15f27dff0077a96396e6219f0d35f57c29bcac22c869828600c",
   "manuscript_tex_sha256": "3ba627a1a4182a3dcb1a224381a677d315142d3f938c666f867344b7aa9fe9cc",
-  "video_version": "v19",
-  "video_sha256": "a4fe32d73ebc54a1d04b0cf1c840d05b3bc8c1002cb964719dbab904360c6a72",
+  "video_version": "v20",
+  "video_sha256": "80aca75d7722115c7224b6c8528c134395a42d2cd26f13e892ced40d4f5e3223",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -39,7 +39,7 @@
     "assets/video/optimization.mp4": "3a8247484137a9c8dd8afc168e789a1e695033890a98acc569f74a4c808a48c7",
     "assets/video/failure.mp4": "98879d916b9b0fe8a13125034e65dbfc7e703a318a99767cab622a8fb2b888b3",
     "assets/video/refinement.mp4": "3a77348e8e2bf86d1d2ae52df8171343e85969f16943431ca1ca95357aabf2fc",
-    "assets/video/supplementary.mp4": "a4fe32d73ebc54a1d04b0cf1c840d05b3bc8c1002cb964719dbab904360c6a72",
+    "assets/video/supplementary.mp4": "80aca75d7722115c7224b6c8528c134395a42d2cd26f13e892ced40d4f5e3223",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "6425f9ed16ba0a3eb619e8bd6b1a5390a620008ff35d8295863e9f577d9fd8bc",
@@ -107,14 +107,19 @@
     1080
   ],
   "video_scaling": "Lanczos with accurate rounding",
-  "video_audio_unchanged": true,
+  "video_audio_unchanged": false,
   "manuscript_project_url_footnote": true,
   "video_opening_object": "Pitcher",
   "video_opening_replaced_interval_s": [
     0,
-    5
+    11.6
   ],
-  "video_remaining_timeline_unchanged": true,
+  "video_remaining_timeline_unchanged": false,
   "video_opening_kind": "repair",
-  "video_opening_sequence": 1
+  "video_opening_sequence": 1,
+  "video_duration_s": 170.96666666666667,
+  "video_opening_complete_recording": true,
+  "video_opening_source_duration_s": 10.8,
+  "video_downstream_time_shift_s": 6.6,
+  "video_narration_content_unchanged": true
 }
