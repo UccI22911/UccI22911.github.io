@@ -254,5 +254,5 @@
     "reduced_motion_respected": true,
     "foreground_players_independent": true
   },
-  "mathematics_layout": "Connected logic diagram: path controls, learned sequence support, shared low-release prior, SoftDP, global shortlist, hard graph verification, release count, connectivity score, acceptance and lexicographic choice. Solid data flow, dashed shared-prior dependencies, dotted CMA-ES feedback. Manuscript algorithm follows as reference. Mathematical definitions and SVG assets unchanged."
+  "mathematics_layout": "Connected formula diagram with directional moving markers, independent pause control and reduced-motion support. Solid data flow, dashed shared-prior dependencies, dotted CMA-ES feedback. The separate manuscript algorithm screenshot is omitted from the page. Mathematical definitions and SVG assets unchanged."
 }

@@ -70,6 +70,24 @@ updateBackgroundPlayback();
 const logicFlow = document.querySelector('.logic-flow');
 if (logicFlow) {
   const flowSvg = logicFlow.querySelector('.flow-connections');
+  const flowControl = document.querySelector('#flow-motion');
+  let flowPaused = reducedMotion.matches;
+  function updateFlowMotion() {
+    const paused = flowPaused || document.hidden;
+    logicFlow.classList.toggle('flow-paused', paused);
+    if (paused) flowSvg.pauseAnimations();
+    else flowSvg.unpauseAnimations();
+    flowControl.textContent = flowPaused ? 'Play flow' : 'Pause flow';
+  }
+  flowControl.addEventListener('click', () => {
+    flowPaused = !flowPaused;
+    updateFlowMotion();
+  });
+  reducedMotion.addEventListener('change', () => {
+    flowPaused = reducedMotion.matches;
+    updateFlowMotion();
+  });
+  document.addEventListener('visibilitychange', updateFlowMotion);
   const svgNamespace = 'http://www.w3.org/2000/svg';
   const nodeIds = ['controls', 'local', 'sequence-cost', 'prior', 'search',
     'shortlist', 'validity', 'releases', 'hard', 'acceptance', 'selection'];
@@ -93,6 +111,7 @@ if (logicFlow) {
     triangle.setAttribute('d', 'M0 0L8 4L0 8Z');
     triangle.setAttribute('fill', '#737373');
     marker.append(triangle); defs.append(marker); flowSvg.append(defs);
+    let edgeIndex = 0;
     function edge(d, kind='data') {
       const path = document.createElementNS(svgNamespace, 'path');
       Object.entries({d, fill:'none', stroke:'#737373', 'stroke-width':'1.4',
@@ -100,6 +119,14 @@ if (logicFlow) {
       if (kind==='prior') path.setAttribute('stroke-dasharray', '6 5');
       if (kind==='feedback') path.setAttribute('stroke-dasharray', '2 6');
       flowSvg.append(path);
+      const dot = document.createElementNS(svgNamespace, 'circle');
+      Object.entries({r:'2.5', fill:'#333', stroke:'#fff', 'stroke-width':'.7',
+        class:'flow-signal', 'data-direction':kind}).forEach(([k,v]) => dot.setAttribute(k,v));
+      const motion = document.createElementNS(svgNamespace, 'animateMotion');
+      const duration = Math.max(1.6, path.getTotalLength()/65);
+      Object.entries({path:d, dur:`${duration}s`, begin:`-${edgeIndex++*.37}s`,
+        repeatCount:'indefinite', calcMode:'paced'}).forEach(([k,v]) => motion.setAttribute(k,v));
+      dot.append(motion); flowSvg.append(dot);
     }
     function adjacent(a,b,kind='data') {
       const p=boxes[a],q=boxes[b];
@@ -148,6 +175,7 @@ if (logicFlow) {
       const feedbackGap=(Math.max(prior.bottom,soft.bottom,boxes.shortlist.bottom)+valid.top)/2;
       edge(`M${soft.x},${soft.bottom}V${feedbackGap}H8V${boxes.controls.y}H${boxes.controls.left}`,'feedback');
     }
+    updateFlowMotion();
   }
   let flowFrame;
   function scheduleFlow() {

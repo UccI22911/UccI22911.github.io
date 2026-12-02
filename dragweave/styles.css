@@ -66,8 +66,6 @@ video { width: 100%; height: auto; aspect-ratio: 16/9; background: #f1f1f1; bord
 .reading-notes p { color: #4c4c4c; font-size: 1rem; line-height: 1.75; margin: 0; }
 .three-notes { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px; }
 .algorithm-math { margin-top: 30px; }
-.paper-algorithm { margin: 0 auto 36px; width: 100%; max-width: 320px; }
-.paper-algorithm figcaption { font-size: .875rem; }
 .equations { min-width: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px 28px; align-items: start; }
 .equation { min-width: 0; border-top: 1px solid #ddd; padding: 17px 0 0; scroll-margin-top: 24px; }
 .equation h4 { font-size: 1rem; margin-bottom: 12px; }
@@ -79,6 +77,8 @@ video { width: 100%; height: auto; aspect-ratio: 16/9; background: #f1f1f1; bord
 .flow-legend i { width: 24px; border-top: 1.5px solid #737373; }
 .flow-legend .line-prior { border-top-style: dashed; }
 .flow-legend .line-feedback { border-top-style: dotted; }
+.flow-motion { margin-left: auto; padding: 5px 9px; border: 1px solid #c9c9c9; border-radius: 2px; background: #fff; color: #555; font-size: .875rem; }
+.flow-motion:hover { border-color: #777; color: #111; }
 .logic-flow { position: relative; padding: 32px 32px 20px; }
 .flow-connections { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; overflow: visible; }
 .logic-grid { position: relative; z-index: 1; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 76px 32px; }
@@ -92,7 +92,9 @@ video { width: 100%; height: auto; aspect-ratio: 16/9; background: #f1f1f1; bord
 .flow-output::after { content: ''; position: absolute; top: -7px; left: calc(50% - 4px); border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 7px solid #737373; }
 .flow-output h3 { font-size: 1rem; margin: 0 0 8px; }
 .flow-output p { font-size: .875rem; line-height: 1.65; margin: 0; color: #626262; }
-.algorithm-reference { margin-top: 42px; }
+.flow-output-signal { position: absolute; top: -49px; left: calc(50% - 2.5px); width: 5px; height: 5px; border-radius: 50%; background: #333; animation: flow-output-travel 2.2s linear infinite; }
+.logic-flow.flow-paused + .flow-output .flow-output-signal { animation-play-state: paused; }
+@keyframes flow-output-travel { from { transform: translateY(0); } to { transform: translateY(42px); } }
 .links { margin-top: 24px; font-size: .9375rem; }
 .video-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; }
 .video-pair figure { margin: 0; }
