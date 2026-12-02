@@ -17,7 +17,7 @@ Then open http://localhost:8080/. Opening `index.html` directly also works. Equa
 ## Contents
 
 - Current manuscript and all eleven referenced JPEG figures.
-- Final v16 narrated supplementary video, with burned-in English subtitles.
+- Final v17 1440p narrated supplementary video, with burned-in English subtitles.
 - Native WRS optimization replay in all nine cases, with all ten archived candidate control polygons per generation, highlighted controls, control-yaw arrows and local object frames at 20% of final waypoints, and short excerpts for repair, refinement and physical failures.
 - Six key mathematical expressions taken from the manuscript with display line breaks adapted for the web, compiled with pdflatex and converted to outlined SVG. The reproducible LaTeX sources are included in assets/equations/latex-source.zip. Table symbols also use compiled LaTeX.
 - All 160 numerical values from Table I in JSON/CSV, plus three simultaneously visible objective-comparison tables. Each table has its own motivation, setup, results and analysis.
@@ -30,7 +30,7 @@ The hero and excerpts start paused. Use the controls to play. Chapter buttons se
 
 Simulation statistics reproduce the current manuscript. Repair means graph validity, refinement means reaching zero releases, and ranking means Spearman agreement with the hard connectivity score. Means weight objects equally. The full CSV also includes ESDP/random comparisons and zero-release-witness subsets.
 
-The default optimizer ranks all 110 proposals from 11 populations globally and verifies the Top-10. The accepted trajectory is selected by minimum releases, followed by the hard connectivity score, including the graph-valid initial spline. The native replay is qualitative archived footage, not a fresh optimization or a wall-clock measurement.
+The default optimizer ranks all 110 proposals from 11 populations globally and verifies the Top-10. The accepted trajectory is selected by minimum releases, followed by the hard connectivity score, including the graph-valid initial spline. The native replay is qualitative archived footage, not a fresh optimization or a wall-clock measurement. The full 1440p film is a Lanczos-scaled export of the 1080p master, with the original encoded audio retained.
 
 The film contains 23 matched simulation/robot sequences across nine cases. Its local grasp/IK labels identify displayed alternatives rather than global analytic root numbers. Physical recordings are qualitative demonstrations. Quantitative outcomes are simulation results. The method uses geometry under a quasi-static assumption, without modeling contact forces, friction or object dynamics.
 

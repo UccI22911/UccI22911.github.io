@@ -1,9 +1,9 @@
 {
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
-  "paper_sha256": "d514c6f892f919b777ac06c9c2a0b36401c27d066067f4429eb21ca7ad5a1899",
-  "manuscript_tex_sha256": "5dba502fd40e8bd55c1882eed1d0f78a1fe824f6e4b197459c1f57d6c352be08",
-  "video_version": "v16",
-  "video_sha256": "339c002bc5a2910e38214bb66c5ad7b73c5fab9c089cdd6c949ab94d6310f0d3",
+  "paper_sha256": "ead3b11436bca15f27dff0077a96396e6219f0d35f57c29bcac22c869828600c",
+  "manuscript_tex_sha256": "3ba627a1a4182a3dcb1a224381a677d315142d3f938c666f867344b7aa9fe9cc",
+  "video_version": "v17",
+  "video_sha256": "9000f2063813f7e42e9b7e6763ae749a7d409cc335d05c7329bcccef5a65f390",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -15,7 +15,7 @@
     "selection": "\\tau^\\star=\\lexmin\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau))."
   },
   "assets": {
-    "assets/paper.pdf": "d514c6f892f919b777ac06c9c2a0b36401c27d066067f4429eb21ca7ad5a1899",
+    "assets/paper.pdf": "ead3b11436bca15f27dff0077a96396e6219f0d35f57c29bcac22c869828600c",
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "bde8f5e94faab93ed7c45c5cfc8b7d18d69a86e997971dd036b5858fb467097a",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
@@ -39,7 +39,7 @@
     "assets/video/optimization.mp4": "3a8247484137a9c8dd8afc168e789a1e695033890a98acc569f74a4c808a48c7",
     "assets/video/failure.mp4": "98879d916b9b0fe8a13125034e65dbfc7e703a318a99767cab622a8fb2b888b3",
     "assets/video/refinement.mp4": "3a77348e8e2bf86d1d2ae52df8171343e85969f16943431ca1ca95357aabf2fc",
-    "assets/video/supplementary.mp4": "339c002bc5a2910e38214bb66c5ad7b73c5fab9c089cdd6c949ab94d6310f0d3",
+    "assets/video/supplementary.mp4": "9000f2063813f7e42e9b7e6763ae749a7d409cc335d05c7329bcccef5a65f390",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "6425f9ed16ba0a3eb619e8bd6b1a5390a620008ff35d8295863e9f577d9fd8bc",
@@ -90,12 +90,23 @@
   },
   "figure_explanations": {
     "source": "Current manuscript: graph and score definitions, Experiments and Analysis, and Appendix parameter sensitivity",
-    "manuscript_tex_sha256": "5dba502fd40e8bd55c1882eed1d0f78a1fe824f6e4b197459c1f57d6c352be08",
+    "manuscript_tex_sha256": "3ba627a1a4182a3dcb1a224381a677d315142d3f938c666f867344b7aa9fe9cc",
     "experimental_studies": 6,
     "conceptual_guides": 5,
     "metric_explanations_update_with_selector": false,
     "shared_setup": true,
     "scientific_results_and_media_unchanged": true,
     "objective_tables_display": "Three static tables, simultaneously visible, with individual reading guides"
-  }
+  },
+  "video_resolution": [
+    2560,
+    1440
+  ],
+  "video_original_master_resolution": [
+    1920,
+    1080
+  ],
+  "video_scaling": "Lanczos with accurate rounding",
+  "video_audio_unchanged": true,
+  "manuscript_project_url_footnote": true
 }
