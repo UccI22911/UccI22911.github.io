@@ -65,14 +65,14 @@ video { width: 100%; height: auto; aspect-ratio: 16/9; background: #f1f1f1; bord
 .reading-notes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px; margin-top: 24px; }
 .reading-notes p { color: #4c4c4c; font-size: 1rem; line-height: 1.75; margin: 0; }
 .three-notes { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px; }
-.algorithm-math { display: grid; grid-template-columns: minmax(280px,.8fr) minmax(0,1.2fr); gap: 48px; align-items: start; margin-top: 36px; }
-.paper-algorithm { position: sticky; top: 26px; margin: 0 auto; width: 100%; max-width: 360px; }
+.algorithm-math { margin-top: 30px; }
+.paper-algorithm { margin: 0 auto 36px; width: 100%; max-width: 320px; }
 .paper-algorithm figcaption { font-size: .875rem; }
-.equations { min-width: 0; }
-.equation { min-width: 0; border-top: 1px solid #ddd; padding: 22px 0; scroll-margin-top: 24px; }
-.equation:first-child { padding-top: 0; border-top: 0; }
-.equation p { color: #626262; font-size: .9375rem; line-height: 1.7; margin: 4px 0 0; }
-.math-scroll { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: 4px 0 16px; }
+.equations { min-width: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px 28px; align-items: start; }
+.equation { min-width: 0; border-top: 1px solid #ddd; padding: 17px 0 0; scroll-margin-top: 24px; }
+.equation h4 { font-size: 1rem; margin-bottom: 12px; }
+.equation p { color: #626262; font-size: .875rem; line-height: 1.65; margin: 4px 0 0; }
+.math-scroll { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: 3px 0 12px; }
 .latex-equation { max-width: 100%; height: auto; }
 .links { margin-top: 24px; font-size: .9375rem; }
 .video-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; }
@@ -94,9 +94,7 @@ dialog > img { max-width: none; width: auto; height: auto; }
 @media (max-width: 900px) {
  .site-header { padding: 18px 24px; gap: 20px; }
  .site-header nav { gap: 15px; }
- .algorithm-math { grid-template-columns: 1fr; gap: 35px; }
- .paper-algorithm { position: static; max-width: 360px; margin: auto; }
- .equations { max-width: 680px; width: 100%; margin: auto; }
+ .equations { grid-template-columns: repeat(2,minmax(0,1fr)); }
  .project-title { margin-top: 25px; }
  .figure-row { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 28px; }
  .motivation-row { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); }
@@ -130,5 +128,7 @@ dialog > img { max-width: none; width: auto; height: auto; }
  .figure-row .portrait { max-width: 310px; }
  .reading-notes { grid-template-columns: 1fr; gap: 18px; }
  .figure-help { margin-top: -20px; }
- .math-scroll img[src$="sequence-prior.svg"] { min-width: 390px; }
+}
+@media (max-width: 560px) {
+ .equations { grid-template-columns: 1fr; gap: 22px; }
 }

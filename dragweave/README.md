@@ -22,7 +22,7 @@ Illustrations and most result figures use a two-column layout with an adjacent e
 
 The title background is a silent, semi-transparent 2x2 grid. Pitcher repair and Bottle refinement each pair optimization with the matching robot execution. Background motion has its own pause control, respects reduced-motion preferences and does not pause foreground videos.
 
-The mathematical expressions are compiled with LaTeX and included as outlined SVG. Their sources are downloadable. Table I values are also available as CSV and JSON. The optimization replays and robot videos retain their approved footage, narration, subtitles and timing. All nine native video players can play independently and simultaneously. Figures open at their original resolution.
+Algorithm 1 appears above a three-column grid of mathematical definitions. The grid uses two columns on tablets and one on phones, with smaller formulas and explanatory text. The mathematical expressions are compiled with LaTeX and included as outlined SVG. Their sources are downloadable. Table I values are also available as CSV and JSON. The optimization replays and robot videos retain their approved footage, narration, subtitles and timing. All nine native video players can play independently and simultaneously. Figures open at their original resolution.
 
 The two paired examples show Pitcher repair and Bottle refinement. In each, the optimization is paired with robot sequence 1. The complete film contains 23 matched simulation/robot sequences across nine cases.
 
