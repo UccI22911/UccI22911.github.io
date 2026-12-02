@@ -1,43 +1,32 @@
 'use strict';
-const tabs=Array.from(document.querySelectorAll('[role=tab]'));
-function selectTab(tab){tabs.forEach(t=>{const selected=t===tab;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;const panel=document.querySelector('#'+t.getAttribute('aria-controls'));panel.hidden=!selected;});}
-tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>selectTab(tab));tab.addEventListener('keydown',event=>{let next;if(event.key==='ArrowRight')next=(index+1)%tabs.length;else if(event.key==='ArrowLeft')next=(index+tabs.length-1)%tabs.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=tabs.length-1;else return;event.preventDefault();selectTab(tabs[next]);tabs[next].focus();});});
-const mainVideo=document.querySelector('#main-video');
-document.querySelectorAll('[data-seek]').forEach(button=>button.addEventListener('click',()=>{const seek=()=>{mainVideo.currentTime=Number(button.dataset.seek);mainVideo.play().catch(()=>{});};if(mainVideo.readyState>=1)seek();else{mainVideo.addEventListener('loadedmetadata',seek,{once:true});mainVideo.load();}mainVideo.scrollIntoView({block:'center',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}));
-const hero=document.querySelector('#hero-video'),heroButton=document.querySelector('#hero-play');
-heroButton.addEventListener('click',()=>{if(hero.paused)hero.play().catch(()=>{});else hero.pause();});function updateHeroButton(){const label=hero.paused?'Play preview':'Pause preview';heroButton.textContent=label;}hero.addEventListener('play',updateHeroButton);hero.addEventListener('pause',updateHeroButton);updateHeroButton();
-// Explicit playback avoids downloading and animating the hero for every visitor.
-const dialog=document.querySelector('#figure-dialog');let figureTrigger=null;
-document.querySelectorAll('[data-zoom]').forEach(button=>button.addEventListener('click',()=>{figureTrigger=button;const source=button.querySelector('img');dialog.querySelector('img').src=button.dataset.zoom;dialog.querySelector('img').alt=source.alt;dialog.showModal();}));
-document.querySelector('#close-figure').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog){const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();}});dialog.addEventListener('close',()=>figureTrigger?.focus());
-// Each foreground player is independent, including videos in inactive method tabs.
-
-// Decorative motion is silent and independent of every foreground player.
-const backgroundVideos=Array.from(document.querySelectorAll('[data-background-video]'));
-const backgroundControl=document.querySelector('#background-motion');
-const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-let backgroundPaused=reducedMotion.matches;
-function updateBackgroundControl(){
-  const label=backgroundPaused?'Play background':'Pause background';
-  backgroundControl.querySelector('span').textContent=label;
-  backgroundControl.setAttribute('aria-label',label);
-  backgroundControl.querySelector('path').setAttribute('d',backgroundPaused?'M6 3l11 7-11 7z':'M6 4h3v12H6zM12 4h3v12h-3z');
-}
-function updateBackgroundPlayback(){
-  const shouldPlay=!backgroundPaused&&!document.hidden;
-  backgroundVideos.forEach(video=>{
-    if(!shouldPlay){video.pause();return;}
-    if(!video.getAttribute('src'))video.src=video.dataset.src;
-    video.play().catch(error=>{
-      if(error.name==='AbortError')return;
-      backgroundPaused=true;
-      backgroundVideos.forEach(item=>item.pause());
-      updateBackgroundControl();
-    });
+// Every native video player is independent.
+const mainVideo = document.querySelector('#main-video');
+document.querySelectorAll('[data-seek]').forEach(button => {
+  button.addEventListener('click', () => {
+    const seek = () => {
+      mainVideo.currentTime = Number(button.dataset.seek);
+      mainVideo.play().catch(() => {});
+    };
+    if (mainVideo.readyState >= 1) seek();
+    else { mainVideo.addEventListener('loadedmetadata', seek, {once:true}); mainVideo.load(); }
+    mainVideo.scrollIntoView({block:'center',behavior:'instant'});
   });
-  updateBackgroundControl();
-}
-backgroundControl.addEventListener('click',()=>{backgroundPaused=!backgroundPaused;updateBackgroundPlayback();});
-document.addEventListener('visibilitychange',updateBackgroundPlayback);
-reducedMotion.addEventListener('change',()=>{backgroundPaused=reducedMotion.matches;updateBackgroundPlayback();});
-updateBackgroundPlayback();
+});
+const dialog = document.querySelector('#figure-dialog');
+let figureTrigger = null;
+document.querySelectorAll('[data-zoom]').forEach(button => {
+  button.addEventListener('click', () => {
+    figureTrigger = button;
+    const source = button.querySelector('img');
+    dialog.querySelector('img').src = button.dataset.zoom;
+    dialog.querySelector('img').alt = source.alt;
+    dialog.showModal();
+  });
+});
+document.querySelector('#close-figure').addEventListener('click', () => dialog.close());
+dialog.addEventListener('click', event => {
+  if (event.target !== dialog) return;
+  const box = dialog.getBoundingClientRect();
+  if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+});
+dialog.addEventListener('close', () => figureTrigger?.focus());
