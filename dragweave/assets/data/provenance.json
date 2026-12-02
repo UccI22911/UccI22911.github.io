@@ -12,14 +12,23 @@
     "connectivity": "\\begin{aligned}\nJ_{\\rm hgdp}(\\tau)\n&=-\\log\\sum_{z\\in\\mathcal T_L}P_0(z)V_\\tau(z)\\\\[3pt]&=-\\log\\sum_{r=0}^{M}S_r.\n\\end{aligned}",
     "node-cost": "c(\\mathbf{v}_{l,k,b})=\\psi\\!\\left(\\alpha_e(E_\\phi(\\mathbf T_l,\\boldsymbol g_k,b)-h_e)/t_e\\right),",
     "surrogate": "J_{\\rm esdp}(\\tau)=-\\log\\sum_{z\\in\\mathcal T_L}\nP_0(z)\\exp[-\\bar C(z)].",
-    "selection": "\\tau^\\star\\in\\operatorname*{arg\\,lexmin}\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau))."
+    "selection": "\\tau^\\star\\in\\operatorname*{arg\\,lexmin}\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau)).",
+    "spline-controls": "\\begin{gathered}\\boldsymbol P_m=\\boldsymbol P_m^a+\\boldsymbol S_{\\rm opt}\\boldsymbol\\delta_m,\n\\\\[4pt] \\boldsymbol S_{\\rm opt}=\\operatorname{diag}(s_{xy},s_{xy},s_\\theta).\\end{gathered}",
+    "sequence-prior": "\\begin{gathered}P_{\\rm ref}(\\mathbf{v}^+_{l,k,b}\\mid\\mathbf{v}^-_{l,j,a})=\n\\begin{cases}\np_{\\rm st},&(j,a)=(k,b),\\\\\np_{\\rm rel}/(U-1),&\\text{otherwise}.\n\\end{cases}\\\\[7pt]P_0(z)=(1/U)\\prod_{l=1}^{L-1}\nP_{\\rm ref}(\\mathbf{v}^+_{l,k,b}\\mid\\mathbf{v}^-_{l,j,a}),\\\\[4pt]\n\\sum_{z\\in\\mathcal T_L}P_0(z)=1.\\end{gathered}",
+    "sequence-cost": "\\begin{aligned}\\bar C(z)\n&=\\bar c(\\mathbf{v}^+_{0,k,b})\n+\\sum_{l=0}^{L-1}\\bar c(\\mathbf{v}^-_{l+1,k,b}) \\\\\n&\\quad+\\sum_{l=1}^{L-1}c_{\\rm act}(\\mathbf{v}^-_{l,j,a},\\mathbf{v}^+_{l,k,b})\\,\n\\bar c(\\mathbf{v}^+_{l,k,b}).\\end{aligned}",
+    "global-shortlist": "\\Psi_{K_s}\\leftarrow\\operatorname{TopK}_{\\min}(\\Psi,J_{\\rm esdp})",
+    "valid-sequences": "\\mathcal Z(\\tau)=\\{z\\in\\mathcal T_L:V_\\tau(z)=1\\}.",
+    "acceptance-set": "\\begin{gathered}\\Omega=\\{\\tau\\in\\Psi_{K_s}:C^\\star(\\tau)<\\infty\\},\\\\[5pt]\n\\widehat\\Omega=\\Omega\\cup\\{\\tau^0:C^\\star(\\tau^0)<\\infty\\}.\\end{gathered}"
   },
   "assets": {
+    "assets/images/hero-bottle-refine-opt.jpg": "9712ec84f8a0b1aaba05adf7fc0b44d5aca1621b90e5ae04703c02a4796dbff9",
+    "assets/images/hero-pitcher-repair-robot.jpg": "a5e449aa08ce937829b6d049a9a0ddb1138d313d9f383a0c915fcd804d16eea8",
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "d274063999358b521538ce1693919f5fe32306789e1e7b6c08de367b0531ae09",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
     "assets/images/video-poster.jpg": "25cdfd7fc15c1faf7c0e35b05d92e776ed0e61017180e435513c07ba421a1779",
     "assets/images/fig01_drag_trajectory.jpg": "5723dea28230151d510735a03f7e29c281d6b7cd31365ebbe724adfe38b40278",
+    "assets/images/hero-bottle-refine-robot.jpg": "39c8fad1d243b5782e1e31519853b2f1abd175ae5886e68c3dd979a0c49e0a0c",
     "assets/images/optimization-poster.jpg": "de25d0f920391b44684941f4f2b79c662b2d69e4804ec20e45eef7b90bb3d577",
     "assets/images/web_motivation_refinement.jpg": "28deb6f37a5d9e8624a095dc2219012d2d9156e4cce349765a9eefe199821a2a",
     "assets/images/fig06_deformation_budget.jpg": "d4eb1a3961ad43aa282a487f4c352606e81c62f451894958abdce89114ed9249",
@@ -27,6 +36,7 @@
     "assets/images/fig05_objects_and_grasps.jpg": "eddad057946732d57f6cacc667382aba95a30f675497328ae9016c733612428d",
     "assets/images/fig08_downstream_planning.jpg": "702fc0fa30f70425ed4b05360d12e43589f5e612cd8194fcb533ad04281737e1",
     "assets/images/web_motivation_repair.jpg": "6cacfcc7cbb34bc2f613d142525eed1578d7f2b039afc9e2f352b6523fd72738",
+    "assets/images/hero-pitcher-repair-opt.jpg": "6f1921531b06de5e4702ef2ce3a342f7f9a4efc72220428859fce9a611dbdcbd",
     "assets/images/repair-poster.jpg": "9cf4affabf33530db1b2328d0be401f9963c3ed9cf2af7668df17406ac9b0bee",
     "assets/images/fig02_grasp_ik_graph.jpg": "2d38102e3e32af0f53de429d1b0771408e8e14e51d73c9a7c06c1bd131d53278",
     "assets/images/fig06_verification_cost.jpg": "37cc437b27f402e589fbbe4769ea2652d6ae3fb6a70f04e4c600f804129ae06b",
@@ -34,32 +44,34 @@
     "assets/images/web_verification_cost.jpg": "86ea2598b8f99123a13eb5306204017109b55accfb87397b609ac0f66c25a936",
     "assets/images/failure-poster.jpg": "82dfd548b4cb6768f6ff63eedf927224820ae0263d31d45d6e0bc38ed28c5539",
     "assets/images/fig06_trajectory_examples.jpg": "00e37ad89ba8912d305245854c8ec478732253ba03024dafaa2832795ec9895d",
+    "assets/video/hero-bottle-refine-robot.mp4": "b60a57c4556bcee1b0c57860944aa77541d591bde2a2faea856b23c6fa39a7e0",
     "assets/video/repair.mp4": "a96e778a7a314ffee497f8beae63b80daf44f877da3254daccb4e138e951deee",
+    "assets/video/hero-pitcher-repair-robot.mp4": "14b89648cda6e4c5cbc891c7642e8df7d4397ea10e4fac7963a26674288a35e6",
     "assets/video/optimization.mp4": "3a8247484137a9c8dd8afc168e789a1e695033890a98acc569f74a4c808a48c7",
     "assets/video/failure.mp4": "cbffb04e12bfa657dc34f3ad820346247b1affa6fd7b945dcc554a69aec28f69",
+    "assets/video/hero-pitcher-repair-opt.mp4": "dad3868cfb8799cdb7c7abc308ebb482404bf7fb63f376457518d7d4646cfeec",
     "assets/video/refinement.mp4": "cc020ae4a812038ea6d7d3236440366d3a2eb592677d08137afbe00b9cc56f0c",
+    "assets/video/hero-bottle-refine-opt.mp4": "9180bf60c983d65d25b7b4b5ac44a6f5713691cb2dddf9a45ec25c990fd6f2b6",
     "assets/video/supplementary.mp4": "a00cdd70ae0629b60ae39b3c9cc3efd0a62b1ea8b62735f7c7548193fb27e04c",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "6425f9ed16ba0a3eb619e8bd6b1a5390a620008ff35d8295863e9f577d9fd8bc",
     "assets/equations/surrogate.svg": "a6f062ae62708cf3c62a0498b406a04698312da9b231e6c09f26051c7a25cc55",
-    "assets/equations/latex-source.zip": "22e0980e8c9e0cdb63de73f98861f50045285e8e0e3a4f07407b8212e63d5b52",
+    "assets/equations/sequence-prior.svg": "7140faf20b8bd0a658677f511c799c03e7110022dbc739a5eae4a668757a7b0a",
+    "assets/equations/valid-sequences.svg": "5a373430ec416059b97b6a1cf7e617ef428d733e0c9d76972cee9aa151557fef",
+    "assets/equations/latex-source.zip": "5f8d7583cfabcf2acd5208c0dee1870a8f11f4d091876fa8888f4b9ad54fc122",
+    "assets/equations/global-shortlist.svg": "0867140845d92f75ac2e5a32187586a871c28194c805af0320a5948e04bc278c",
     "assets/equations/connectivity.svg": "776de5b59feafe869307c2831c12965deb94a353c449cc563f8d4ef54edeaff7",
     "assets/equations/release-prior.svg": "b9feb975eb49313df99865f3fd721bd76e07b322a7ae9567499d1230a46038a0",
     "assets/equations/inline-j-no-branch.svg": "4057916eed777295399985237c8c20fa9963c33411d2b2d83d4b4ff3cc70f1f3",
+    "assets/equations/acceptance-set.svg": "305e6403b2d09396a08721bff201ee5e2ce534de8777cbba99ebfbd0d6dbdf9c",
     "assets/equations/minimum-releases.svg": "0be27a002beddc69e5612229d2ebb9201f772fdd31b213044936b0431941b574",
     "assets/equations/selection.svg": "176cf92b17114eb9223c1030f8479c11c21df7114dfc93e4892039c6cd3dea90",
     "assets/equations/inline-j-esdp.svg": "389f1a5c4da577667cb475cc431acf3c855f032819e8588c32ba1ee80752de75",
     "assets/equations/inline-j-best.svg": "1c7dbc4e5531a5c6a48ebee7cce115a9a501942ee48fbfe1a0379f87ea0c5404",
     "assets/equations/inline-j-pos.svg": "a417f1dc18ad1a0bc0f9aafda940bb18a62fb8b9f1c29d53e4ceb28c35064917",
-    "assets/images/hero-bottle-refine-opt.jpg": "9712ec84f8a0b1aaba05adf7fc0b44d5aca1621b90e5ae04703c02a4796dbff9",
-    "assets/images/hero-pitcher-repair-robot.jpg": "a5e449aa08ce937829b6d049a9a0ddb1138d313d9f383a0c915fcd804d16eea8",
-    "assets/images/hero-bottle-refine-robot.jpg": "39c8fad1d243b5782e1e31519853b2f1abd175ae5886e68c3dd979a0c49e0a0c",
-    "assets/images/hero-pitcher-repair-opt.jpg": "6f1921531b06de5e4702ef2ce3a342f7f9a4efc72220428859fce9a611dbdcbd",
-    "assets/video/hero-bottle-refine-robot.mp4": "b60a57c4556bcee1b0c57860944aa77541d591bde2a2faea856b23c6fa39a7e0",
-    "assets/video/hero-pitcher-repair-robot.mp4": "14b89648cda6e4c5cbc891c7642e8df7d4397ea10e4fac7963a26674288a35e6",
-    "assets/video/hero-pitcher-repair-opt.mp4": "dad3868cfb8799cdb7c7abc308ebb482404bf7fb63f376457518d7d4646cfeec",
-    "assets/video/hero-bottle-refine-opt.mp4": "9180bf60c983d65d25b7b4b5ac44a6f5713691cb2dddf9a45ec25c990fd6f2b6"
+    "assets/equations/spline-controls.svg": "bf5689882e4b6e5dc298414103d85278b0677905a88bbe0c484d2fbeacb99c07",
+    "assets/equations/sequence-cost.svg": "60fd91c7bd9f523b2317f5ea398595b62769fe31a16e63dc6295f64112233f26"
   },
   "formula_renderer": {
     "engine": "pdflatex",
@@ -172,6 +184,27 @@
         "optimization_display_speed": "Retimed to the paired recording length for decorative playback only",
         "robot_speed": "1x source speed, rounded to the nearest output frame"
       }
+    ]
+  },
+  "algorithm_formula_sources": {
+    "spline-controls": [
+      "eq:control_scale"
+    ],
+    "sequence-prior": [
+      "eq:release_transition_prior",
+      "eq:sequence_prior"
+    ],
+    "sequence-cost": [
+      "eq:cbar_sequence"
+    ],
+    "global-shortlist": [
+      "alg:graph_verified_optimization"
+    ],
+    "valid-sequences": [
+      "eq:valid_sequence_set"
+    ],
+    "acceptance-set": [
+      "eq:accept_set"
     ]
   }
 }

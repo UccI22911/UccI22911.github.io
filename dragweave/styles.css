@@ -421,3 +421,43 @@ html[lang="zh-CN"] .figure-guide dd, html[lang="zh-CN"] .panel-copy p { line-hei
   .equation-card { padding: 22px 18px; }
   .math-loop { padding: 15px 18px; }
 }
+
+/* Algorithm steps occupy one column, with corresponding concepts alongside. */
+.algorithm-concepts .equation-intro { max-width: 850px; }
+.algorithm-io { margin: 28px 0 30px; padding: 20px 24px; background: #f3f8f6; border: 1px solid #d9e8e2; border-radius: 12px; }
+.algorithm-io p { margin: 0; font-size: 1rem; line-height: 1.65; color: var(--muted); }
+.algorithm-io p + p { margin-top: 8px; }
+.algorithm-columns-head, .algorithm-phase { display: grid; grid-template-columns: minmax(250px,.82fr) minmax(0,2fr); gap: 32px; }
+.algorithm-columns-head { padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+.algorithm-columns-head p { margin: 0; color: var(--green); font-size: .875rem; font-weight: 700; }
+.algorithm-phase { position: relative; padding: 30px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.algorithm-step { position: sticky; top: 108px; padding: 0 12px 0 0; }
+.algorithm-step-heading { display: flex; align-items: baseline; gap: 12px; margin-bottom: 20px; }
+.algorithm-step-heading > span { color: var(--green); font-size: .875rem; font-weight: 700; }
+.algorithm-step h4 { font-size: 1.2rem; line-height: 1.4; margin: 0; }
+.algorithm-instructions { padding-left: 21px; margin: 0; }
+.algorithm-instructions li { padding-left: 3px; font-size: 1rem; line-height: 1.7; color: var(--muted); }
+.algorithm-instructions li + li { margin-top: 16px; }
+.algorithm-instructions li::marker { color: var(--green); font-size: .875rem; }
+.algorithm-loop { border-left: 3px solid var(--green); padding: 10px 14px; background: #edf6f3; color: var(--green); font-size: .9375rem; line-height: 1.6; margin-bottom: 20px; }
+.algorithm-concepts .concept-grid { gap: 18px; }
+.algorithm-concepts .equation-card { padding: 22px; }
+.algorithm-concepts .equation-card h4 { font-size: 1.0625rem; margin-bottom: 20px; }
+.algorithm-concepts .concept-wide { grid-column: 1 / -1; }
+.algorithm-after { padding: 20px 24px; border-left: 3px solid var(--green); background: #f3f8f6; color: var(--muted); font-size: 1rem; line-height: 1.7; margin-top: 28px; }
+@media (min-width: 901px) and (max-width: 1150px) {
+  .algorithm-columns-head, .algorithm-phase { grid-template-columns: minmax(240px,.8fr) minmax(0,1.5fr); gap: 26px; }
+  .algorithm-concepts .concept-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .algorithm-columns-head { display: none; }
+  .algorithm-phase { grid-template-columns: 1fr; gap: 24px; }
+  .algorithm-step { position: static; padding-right: 0; }
+  .algorithm-concepts .concept-grid { grid-template-columns: 1fr; }
+  .algorithm-io { padding: 18px; }
+}
+@media (max-width: 500px) {
+  .algorithm-concepts .equation-card { padding: 20px 16px; }
+  .algorithm-concepts img[src$="sequence-prior.svg"] { min-width: 420px; }
+}
+.algorithm-notation { color: var(--muted); font-size: .9375rem; line-height: 1.7; margin: -10px 0 28px; max-width: 960px; }
