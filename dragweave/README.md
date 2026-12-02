@@ -17,7 +17,7 @@ Then open http://localhost:8080/. Opening `index.html` directly also works. Equa
 ## Contents
 
 - Current manuscript and all eleven referenced JPEG figures.
-- Final v18 1440p narrated supplementary video, with burned-in English subtitles and a Pitcher opening clip.
+- Final v19 1440p narrated supplementary video, with burned-in English subtitles and a Pitcher repair opening clip.
 - Native WRS optimization replay in all nine cases, with all ten archived candidate control polygons per generation, highlighted controls, control-yaw arrows and local object frames at 20% of final waypoints, and short excerpts for repair, refinement and physical failures.
 - Six key mathematical expressions taken from the manuscript with display line breaks adapted for the web, compiled with pdflatex and converted to outlined SVG. The reproducible LaTeX sources are included in assets/equations/latex-source.zip. Table symbols also use compiled LaTeX.
 - All 160 numerical values from Table I in JSON/CSV, plus three simultaneously visible objective-comparison tables. Each table has its own motivation, setup, results and analysis.
