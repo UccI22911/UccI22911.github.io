@@ -31,7 +31,6 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 30px; }
 .hero-background-cell:nth-child(-n+2) > span { top: 9px; bottom: auto; }
 .background-control { position: absolute; z-index: 2; right: 14px; bottom: 12px; border: 1px solid #d3d3d3; border-radius: 2px; padding: 7px 11px; background: #fffffff2; color: #555; font-size: .875rem; }
 .background-control:hover { color: #111; border-color: #777; }
-.project-title h1 { font-size: clamp(3rem, 6.7vw, 5.4rem); letter-spacing: -.045em; margin: 0 0 24px; }
 .paper-title { font-size: clamp(1.4rem, 2.7vw, 1.9rem); line-height: 1.45; font-weight: 600; margin: 0 auto 25px; }
 .authors { margin: 0 0 10px; color: #494949; }
 .review-status { margin: 0; color: #6a6a6a; font-size: .9375rem; }
@@ -112,7 +111,6 @@ dialog > img { max-width: none; width: auto; height: auto; }
  .hero-background { gap: 5px; }
  .hero-background-cell video { opacity: .18; }
  .hero-background-cell > span { display: none; }
- .project-title h1 { margin-bottom: 20px; }
  .paper-title { font-size: 1.35rem; }
  .paper-title br { display: none; }
  .review-status { font-size: .875rem; }
