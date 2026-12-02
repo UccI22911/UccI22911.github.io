@@ -15,7 +15,6 @@
     "selection": "\\tau^\\star\\in\\operatorname*{arg\\,lexmin}\\nolimits_{\\tau\\in\\widehat\\Omega}(C^\\star(\\tau),J_{\\rm hgdp}(\\tau))."
   },
   "assets": {
-    "assets/paper.pdf": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "d274063999358b521538ce1693919f5fe32306789e1e7b6c08de367b0531ae09",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",

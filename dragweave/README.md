@@ -14,9 +14,11 @@ python3 -m http.server 8080
 
 Then open http://localhost:8080/. Opening `index.html` directly also works. Equations, media, fonts (system stack) and result data do not require a third-party CDN. There is no analytics integration, cookie banner or account system.
 
+The manuscript PDF is withheld during review. This public directory contains no paper download link or PDF.
+
 ## Contents
 
-- Current manuscript and all eleven referenced JPEG figures.
+- All eleven research figures in JPEG format.
 - Final v21, journal-neutral 1440p narrated supplementary video, with burned-in English subtitles and the complete Pitcher repair opening recording.
 - Native WRS optimization replay in all nine cases, with all ten archived candidate control polygons per generation, highlighted controls, control-yaw arrows and local object frames at 20% of final waypoints, and short excerpts for repair, refinement and physical failures.
 - Six key mathematical expressions taken from the manuscript with display line breaks adapted for the web, compiled with pdflatex and converted to outlined SVG. The reproducible LaTeX sources are included in assets/equations/latex-source.zip. Table symbols also use compiled LaTeX.
@@ -44,7 +46,7 @@ The film contains 23 matched simulation/robot sequences across nine cases. Its l
 
 ## Open-source scope
 
-Website code is MIT-licensed. The manuscript, media and research data retain their respective authors' rights. This release does not contain the algorithm implementation, checkpoints, training datasets, private run directories or robot-control configuration. See `LICENSE`.
+Website code is MIT-licensed. The media and research data retain their respective authors' rights. This release does not contain the algorithm implementation, checkpoints, training datasets, private run directories or robot-control configuration. See `LICENSE`.
 
 ## Deployment
 
