@@ -150,7 +150,7 @@
   "website_languages": [
     "en"
   ],
-  "website_layout": "White research project page. Each illustration is paired with adjacent explanatory prose. Dense manuscript table and complete Figure 6 use capped full-width layouts with panel-by-panel reading notes. Algorithm 1 precedes a three-column grid of mathematical definitions.",
+  "website_layout": "White research project page. Each illustration is paired with adjacent explanatory prose. Dense manuscript table and complete Figure 6 use capped full-width layouts with panel-by-panel reading notes. A connected formula diagram explains search, shared-prior scoring, hard verification and selection.",
   "algorithm_formula_sources": {
     "spline-controls": [
       "eq:control_scale"
@@ -254,5 +254,5 @@
     "reduced_motion_respected": true,
     "foreground_players_independent": true
   },
-  "mathematics_layout": "Algorithm above a three-column formula grid, two columns on tablets and one on phones. Smaller formula display and explanatory text. Mathematical definitions and SVG assets unchanged."
+  "mathematics_layout": "Connected logic diagram: path controls, learned sequence support, shared low-release prior, SoftDP, global shortlist, hard graph verification, release count, connectivity score, acceptance and lexicographic choice. Solid data flow, dashed shared-prior dependencies, dotted CMA-ES feedback. Manuscript algorithm follows as reference. Mathematical definitions and SVG assets unchanged."
 }

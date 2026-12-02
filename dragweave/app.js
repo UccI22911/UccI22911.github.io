@@ -65,3 +65,100 @@ reducedMotion.addEventListener('change', () => {
   updateBackgroundPlayback();
 });
 updateBackgroundPlayback();
+
+// Connect the actual formula boxes, keeping arrows correct as images and fonts load.
+const logicFlow = document.querySelector('.logic-flow');
+if (logicFlow) {
+  const flowSvg = logicFlow.querySelector('.flow-connections');
+  const svgNamespace = 'http://www.w3.org/2000/svg';
+  const nodeIds = ['controls', 'local', 'sequence-cost', 'prior', 'search',
+    'shortlist', 'validity', 'releases', 'hard', 'acceptance', 'selection'];
+  const flowNodes = Object.fromEntries(nodeIds.map(id =>
+    [id, document.querySelector('#formula-' + id)]));
+  function drawFlowConnections() {
+    const root = logicFlow.getBoundingClientRect();
+    const boxes = Object.fromEntries(nodeIds.map(id => {
+      const b = flowNodes[id].getBoundingClientRect();
+      return [id, {left:b.left-root.left, right:b.right-root.left,
+        top:b.top-root.top, bottom:b.bottom-root.top,
+        x:(b.left+b.right)/2-root.left, y:(b.top+b.bottom)/2-root.top}];
+    }));
+    flowSvg.setAttribute('viewBox', `0 0 ${root.width} ${root.height}`);
+    flowSvg.replaceChildren();
+    const defs = document.createElementNS(svgNamespace, 'defs');
+    const marker = document.createElementNS(svgNamespace, 'marker');
+    Object.entries({id:'logic-arrow', viewBox:'0 0 8 8', refX:'8', refY:'4',
+      markerWidth:'7', markerHeight:'7', orient:'auto'}).forEach(([k,v]) => marker.setAttribute(k,v));
+    const triangle = document.createElementNS(svgNamespace, 'path');
+    triangle.setAttribute('d', 'M0 0L8 4L0 8Z');
+    triangle.setAttribute('fill', '#737373');
+    marker.append(triangle); defs.append(marker); flowSvg.append(defs);
+    function edge(d, kind='data') {
+      const path = document.createElementNS(svgNamespace, 'path');
+      Object.entries({d, fill:'none', stroke:'#737373', 'stroke-width':'1.4',
+        'marker-end':'url(#logic-arrow)', 'data-connection':kind}).forEach(([k,v]) => path.setAttribute(k,v));
+      if (kind==='prior') path.setAttribute('stroke-dasharray', '6 5');
+      if (kind==='feedback') path.setAttribute('stroke-dasharray', '2 6');
+      flowSvg.append(path);
+    }
+    function adjacent(a,b,kind='data') {
+      const p=boxes[a],q=boxes[b];
+      edge(`M${p.x},${p.bottom}V${q.top}`,kind);
+    }
+    function outside(a,b,side,lane,kind='data') {
+      const p=boxes[a],q=boxes[b];
+      const x=side==='left' ? 8+lane*6 : root.width-8-lane*6;
+      const px=side==='left' ? p.left : p.right;
+      const qx=side==='left' ? q.left : q.right;
+      edge(`M${px},${p.y}H${x}V${q.y}H${qx}`,kind);
+    }
+    if (window.matchMedia('(max-width: 900px)').matches) {
+      adjacent('controls','local'); adjacent('local','sequence-cost');
+      outside('sequence-cost','search','right',0);
+      adjacent('prior','search','prior'); adjacent('search','shortlist');
+      adjacent('shortlist','validity'); adjacent('validity','releases');
+      outside('validity','hard','right',1);
+      outside('validity','acceptance','right',2);
+      outside('releases','selection','left',1);
+      outside('hard','selection','left',2);
+      adjacent('acceptance','selection');
+      outside('prior','hard','left',3,'prior');
+      outside('search','controls','left',0,'feedback');
+    } else {
+      function horizontal(a,b,kind='data') {
+        const p=boxes[a],q=boxes[b],x=(p.right+q.left)/2;
+        edge(`M${p.right},${p.y}H${x}V${q.y}H${q.left}`,kind);
+      }
+      horizontal('controls','local'); horizontal('local','sequence-cost');
+      const seq=boxes['sequence-cost'],soft=boxes.search;
+      const gap=(Math.max(boxes.controls.bottom,boxes.local.bottom,seq.bottom)+soft.top)/2;
+      edge(`M${seq.x},${seq.bottom}V${gap}H${soft.x}V${soft.top}`);
+      horizontal('prior','search','prior'); horizontal('search','shortlist');
+      const valid=boxes.validity;
+      edge(`M${boxes.shortlist.x},${boxes.shortlist.bottom}V${valid.top}`);
+      ['releases','hard','acceptance'].forEach(id => {
+        const q=boxes[id]; edge(`M${q.x},${valid.bottom}V${q.top}`);
+      });
+      ['releases','hard','acceptance'].forEach(id => {
+        const p=boxes[id]; edge(`M${p.x},${p.bottom}V${boxes.selection.top}`);
+      });
+      const prior=boxes.prior,hard=boxes.hard;
+      const priorGap=(valid.bottom+hard.top)/2-6;
+      edge(`M${prior.left},${prior.y}H20V${priorGap}H${hard.x}V${hard.top}`,'prior');
+      const feedbackGap=(Math.max(prior.bottom,soft.bottom,boxes.shortlist.bottom)+valid.top)/2;
+      edge(`M${soft.x},${soft.bottom}V${feedbackGap}H8V${boxes.controls.y}H${boxes.controls.left}`,'feedback');
+    }
+  }
+  let flowFrame;
+  function scheduleFlow() {
+    cancelAnimationFrame(flowFrame);
+    flowFrame=requestAnimationFrame(drawFlowConnections);
+  }
+  const flowResize = new ResizeObserver(scheduleFlow);
+  flowResize.observe(logicFlow);
+  Object.values(flowNodes).forEach(node => flowResize.observe(node));
+  logicFlow.querySelectorAll('img').forEach(image => image.addEventListener('load',scheduleFlow));
+  window.addEventListener('resize',scheduleFlow);
+  document.fonts.ready.then(scheduleFlow);
+  scheduleFlow();
+}

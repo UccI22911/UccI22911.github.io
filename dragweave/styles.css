@@ -74,6 +74,25 @@ video { width: 100%; height: auto; aspect-ratio: 16/9; background: #f1f1f1; bord
 .equation p { color: #626262; font-size: .875rem; line-height: 1.65; margin: 4px 0 0; }
 .math-scroll { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: 3px 0 12px; }
 .latex-equation { max-width: 100%; height: auto; }
+.flow-legend { display: flex; flex-wrap: wrap; gap: 12px 26px; color: #656565; font-size: .875rem; margin: 24px 0 6px; }
+.flow-legend > span { display: inline-flex; align-items: center; gap: 8px; }
+.flow-legend i { width: 24px; border-top: 1.5px solid #737373; }
+.flow-legend .line-prior { border-top-style: dashed; }
+.flow-legend .line-feedback { border-top-style: dotted; }
+.logic-flow { position: relative; padding: 32px 32px 20px; }
+.flow-connections { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; overflow: visible; }
+.logic-grid { position: relative; z-index: 1; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 76px 32px; }
+.flow-node { border: 1px solid #bdbdbd; padding: 18px; background: #fff; }
+.flow-node h4 { font-size: 1rem; margin-bottom: 14px; }
+.flow-node p { font-size: .875rem; line-height: 1.65; }
+.flow-wide { grid-column: 1 / -1; }
+.flow-wide .flow-content { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 28px; align-items: center; }
+.flow-output { position: relative; margin: 28px 32px 40px; border: 1px solid #bdbdbd; padding: 18px 24px; text-align: center; }
+.flow-output::before { content: ''; position: absolute; top: -49px; left: 50%; height: 44px; border-left: 1.5px solid #737373; }
+.flow-output::after { content: ''; position: absolute; top: -7px; left: calc(50% - 4px); border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 7px solid #737373; }
+.flow-output h3 { font-size: 1rem; margin: 0 0 8px; }
+.flow-output p { font-size: .875rem; line-height: 1.65; margin: 0; color: #626262; }
+.algorithm-reference { margin-top: 42px; }
 .links { margin-top: 24px; font-size: .9375rem; }
 .video-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; }
 .video-pair figure { margin: 0; }
@@ -95,6 +114,8 @@ dialog > img { max-width: none; width: auto; height: auto; }
  .site-header { padding: 18px 24px; gap: 20px; }
  .site-header nav { gap: 15px; }
  .equations { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .logic-grid { grid-template-columns: 1fr; row-gap: 46px; }
+ .flow-wide .flow-content { grid-template-columns: 1fr; gap: 0; }
  .project-title { margin-top: 25px; }
  .figure-row { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 28px; }
  .motivation-row { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); }
