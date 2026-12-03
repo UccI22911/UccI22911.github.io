@@ -174,30 +174,6 @@ if (logicFlow) {
       adjacent('acceptance','selection','verified');
       outside('prior','hard','left',3,'prior');
       outside('search','controls','left',0,'feedback');
-    } else if (!logicFlow.closest('.math-workbench').classList.contains('diagram-expanded')) {
-      function horizontal(a,b,kind='data') {
-        const p=boxes[a],q=boxes[b],x=(p.right+q.left)/2;
-        edge(`M${p.right},${p.y}H${x}V${q.y}H${q.left}`,kind);
-      }
-      horizontal('controls','local');
-      const local=boxes.local,seq=boxes['sequence-cost'],soft=boxes.search;
-      const generationGap=(local.bottom+seq.top)/2;
-      edge(`M${local.x},${local.bottom}V${generationGap}H${seq.x}V${seq.top}`);
-      horizontal('sequence-cost','search');
-      const shortlist=boxes.shortlist,valid=boxes.validity,accept=boxes.acceptance;
-      edge(`M${soft.right},${soft.y}H${root.width-20}V${shortlist.top-22}H${shortlist.x}V${shortlist.top}`);
-      horizontal('shortlist','validity');
-      edge(`M${valid.x},${valid.bottom}V${accept.top}`,'verified');
-      const release=boxes.releases,hard=boxes.hard,selected=boxes.selection;
-      edge(`M${valid.x},${valid.bottom}V${accept.top-20}H20V${release.top-22}H${release.x}V${release.top}`,'verified');
-      edge(`M${valid.right},${valid.y}H${root.width-8}V${hard.top-22}H${hard.x}V${hard.top}`,'verified');
-      edge(`M${accept.right},${accept.y}H${root.width-20}V${selected.top-18}H${selected.x}V${selected.top}`,'verified');
-      edge(`M${release.x},${release.bottom}V${selected.top}`,'choice');
-      edge(`M${hard.x},${hard.bottom}V${selected.top}`,'choice');
-      const prior=boxes.prior;
-      edge(`M${prior.x},${prior.top}V${prior.top-20}H${soft.x}V${soft.bottom}`,'prior');
-      edge(`M${prior.left},${prior.y}H8V${hard.top-12}H${hard.x}V${hard.top}`,'prior');
-      edge(`M${soft.right},${soft.y}H${root.width-8}V8H8V${boxes.controls.y}H${boxes.controls.left}`,'feedback');
     } else {
       function horizontal(a,b,kind='data') {
         const p=boxes[a],q=boxes[b],x=(p.right+q.left)/2;
@@ -232,12 +208,6 @@ if (logicFlow) {
     cancelAnimationFrame(flowFrame);
     flowFrame=requestAnimationFrame(drawFlowConnections);
   }
-  document.querySelector('#diagram-layout').addEventListener('click', event => {
-    const expanded=logicFlow.closest('.math-workbench').classList.toggle('diagram-expanded');
-    event.currentTarget.textContent=expanded ? 'Show linked replay' : 'Full-width diagram';
-    event.currentTarget.setAttribute('aria-expanded',String(expanded));
-    scheduleFlow();
-  });
   const flowResize = new ResizeObserver(scheduleFlow);
   flowResize.observe(logicFlow);
   Object.values(flowNodes).forEach(node => flowResize.observe(node));
@@ -246,116 +216,3 @@ if (logicFlow) {
   document.fonts.ready.then(scheduleFlow);
   scheduleFlow();
 }
-
-// The replay and chart use the recording's archived frame transitions, not invented timings.
-(async function linkedOptimizationReplay() {
-  const video=document.querySelector('#walk-video');
-  if(!video) return;
-  const host=document.querySelector('.walkthrough');
-  const play=document.querySelector('#walk-play');
-  const scrub=document.querySelector('#walk-scrub');
-  const chart=document.querySelector('#walk-chart');
-  const title=document.querySelector('#walk-title');
-  const description=document.querySelector('#walk-description');
-  const links=document.querySelector('#walk-links');
-  const callout=document.querySelector('#walk-callout');
-  const sceneNote=document.querySelector('#walk-scene-note');
-  let data;
-  try {
-    const response=await fetch('assets/data/optimization-walkthrough.json');
-    if(!response.ok) throw new Error('Replay data unavailable');
-    data=await response.json();
-  } catch(error) {
-    description.textContent='Replay annotations could not load. Reload to try again.';
-    play.disabled=true;
-    return;
-  }
-  video.playbackRate=0.25;
-  document.querySelector('#walk-speed').addEventListener('change',event=>{video.playbackRate=Number(event.target.value);});
-  let previousKey='',animationFrame;
-  function plot(generation,verified) {
-    const x=g=>36+g*29.8;
-    const y=s=>126-(s-2)*26;
-    let content='';
-    for(const value of [2,3,4,5,6]) {
-      content+=`<path d="M36 ${y(value)}H334" stroke="#e5eaf1" fill="none"/><text x="27" y="${y(value)+4}" text-anchor="end" fill="#788599" font-size="11">${value}</text>`;
-    }
-    for(const g of [0,2,4,6,8,10]) content+=`<text x="${x(g)}" y="143" text-anchor="middle" fill="#788599" font-size="11">${g}</text>`;
-    content+='<text x="185" y="156" text-anchor="middle" fill="#65748b" font-size="11">CMA-ES generation</text>';
-    if(generation>=0) content+=`<path d="M${x(generation)} 14V126" stroke="#ccd8ec" stroke-dasharray="3 3"/>`;
-    for(const p of data.proposals.filter(p=>p.generation<=generation)) {
-      content+=`<circle cx="${x(p.generation)}" cy="${y(p.score)}" r="2.1" fill="#a0aab9" opacity=".55"/>`;
-      if(verified&&p.shortlist) content+=`<circle cx="${x(p.generation)}" cy="${y(p.score)}" r="4.2" fill="none" stroke="#775d9f" stroke-width="1.6"/>`;
-    }
-    const points=data.trace.filter(p=>p.generation<=generation).map(p=>`${x(p.generation)},${y(p.best_j)}`).join(' ');
-    if(points) content+=`<polyline points="${points}" fill="none" stroke="#526fab" stroke-width="2.3"/>`;
-    if(verified) {
-      const p=data.proposals.find(p=>p.id===data.selected_id),cx=x(p.generation),cy=y(p.score);
-      content+=`<path d="M${cx} ${cy-5}l5 5-5 5-5-5Z" fill="#a5637d" stroke="#fff"/>`;
-    }
-    chart.innerHTML=content;
-  }
-  function render() {
-    const time=video.currentTime||0;
-    scrub.value=String(time);
-    document.querySelector('#walk-time').textContent=`${time.toFixed(1)} / 8 s`;
-    play.textContent=video.paused ? 'Play replay' : 'Pause replay';
-    const frame=Math.floor(time*data.fps+0.001);
-    let state=data.states[0];
-    for(const next of data.states) if(frame>=next.frame) state=next;
-    const phase=state.selected?'verified':state.generation<0?'initial':'search';
-    const key=phase+state.generation;
-    if(key===previousKey) return;
-    previousKey=key;
-    host.dataset.phase=phase;
-    document.querySelectorAll('.flow-node').forEach(n=>n.classList.remove('is-replay-active'));
-    let active=[];
-    if(phase==='initial') {
-      title.textContent='Initial spline controls';
-      callout.textContent='01 · Initial controls';
-      sceneNote.textContent='Fixed endpoints · three free controls';
-      description.textContent='The endpoint controls remain fixed. CMA-ES changes only the three interior controls.';
-      links.textContent='Diagram: Spline controls';
-      active=['controls'];
-    } else if(phase==='search') {
-      title.textContent=`Generation ${state.generation} · learned-score search`;
-      callout.textContent='01 · Control proposals';
-      sceneNote.textContent='Blue: population · orange: best so far';
-      description.textContent=state.generation<10 ? 'Ten candidate control polygons generate ten paths. The EBM and SoftDP score them, and the scores guide the next CMA-ES update.' : 'The final population completes the pool of 110 proposals. The surrogate scores rank the full pool for the global shortlist.';
-      links.textContent='Diagram: Controls → Node cost → Sequence cost → SoftDP';
-      active=['controls','local','sequence-cost','search'];
-    } else {
-      title.textContent='Global Top-10 · verified choice';
-      callout.textContent='02–03 · Verified result';
-      sceneNote.textContent='Green: global Top-10 · orange: selected path';
-      description.textContent='The saved result shows the global Top-10 and the chosen path. Hard-checked release counts and connectivity determine the choice.';
-      links.textContent='Diagram: Shortlist → Hard checks → Minimum releases, then connectivity';
-      active=['shortlist','validity','acceptance','releases','hard','selection'];
-    }
-    for(const id of active) document.querySelector('#formula-'+id).classList.add('is-replay-active');
-    plot(state.generation,state.selected);
-  }
-  function tick() { render(); if(!video.paused&&!video.ended) animationFrame=requestAnimationFrame(tick); }
-  video.addEventListener('play',()=>{cancelAnimationFrame(animationFrame);tick();});
-  for(const event of ['pause','loadedmetadata','loadeddata','seeking','seeked','timeupdate','ended']) video.addEventListener(event,render);
-  play.addEventListener('click',()=>video.paused?video.play().catch(()=>{}):video.pause());
-  function seekReplay(time,after=()=>{}) {
-    const seek=()=>{video.currentTime=time;render();after();};
-    if(video.readyState>=1) seek();
-    else {video.addEventListener('loadedmetadata',seek,{once:true});video.load();}
-  }
-  scrub.addEventListener('input',()=>seekReplay(Number(scrub.value)));
-  function locatePhase() {
-    const phase=host.dataset.phase;
-    const selector=phase==='verified'?'.stage-verify':'.stage-search';
-    const target=document.querySelector(selector);
-    const visible=window.getComputedStyle(target).display!=='none';
-    (visible?target:document.querySelector(phase==='verified'?'#formula-shortlist':'#formula-controls')).scrollIntoView({block:'start',behavior:'smooth'});
-  }
-  document.querySelector('#walk-follow').addEventListener('click',locatePhase);
-  document.querySelectorAll('[data-walk-seek]').forEach(button=>button.addEventListener('click',()=>{
-    video.pause();seekReplay(Number(button.dataset.walkSeek),locatePhase);
-  }));
-  render();
-  host.querySelectorAll('button').forEach(button=>{button.disabled=false;});
-})();

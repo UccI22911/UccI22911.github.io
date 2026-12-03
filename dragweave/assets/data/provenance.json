@@ -71,8 +71,7 @@
     "assets/equations/inline-j-best.svg": "9aa3eb9b19a95a3147c65c7f851849dde7bac5095523b0501ded87ccccad2d8c",
     "assets/equations/inline-j-pos.svg": "1bc253129a5a14c57ffd3b5987e280d62e6b4d27c1a2b6f300ed833d012a4de1",
     "assets/equations/spline-controls.svg": "2bb99d5699f256be635142a8d1ce53c403a7913e7bdd5779d721f0137e682cf0",
-    "assets/equations/sequence-cost.svg": "cb1cc9fdf0d7bb053bafb62cbef5cffa7d30a455642435e3a31adc0acb72318f",
-    "assets/data/optimization-walkthrough.json": "32fb60941843b6f2771349a00de302cc6f99396bacc013ad2243b5d8911aed21"
+    "assets/equations/sequence-cost.svg": "cb1cc9fdf0d7bb053bafb62cbef5cffa7d30a455642435e3a31adc0acb72318f"
   },
   "formula_renderer": {
     "engine": "pdflatex",
@@ -255,14 +254,5 @@
     "reduced_motion_respected": true,
     "foreground_players_independent": true
   },
-  "mathematics_layout": "Connected formula diagram with directional moving markers, independent pause control and reduced-motion support. Solid data flow, dashed shared-prior dependencies, dotted CMA-ES feedback. The separate manuscript algorithm screenshot is omitted from the page. Mathematical definitions and SVG assets unchanged.",
-  "linked_optimization_replay": {
-    "duration_s": 8,
-    "generation_states": 11,
-    "search_start_frame": 12,
-    "verified_result_start_frame": 192,
-    "fps": 30,
-    "verification_display": "Saved result, not a live timing display",
-    "video_asset_unchanged": true
-  }
+  "mathematics_layout": "Connected formula diagram with directional moving markers, independent pause control and reduced-motion support. Solid data flow, dashed shared-prior dependencies, dotted CMA-ES feedback. The separate manuscript algorithm screenshot is omitted from the page. Mathematical definitions and SVG assets unchanged."
 }
