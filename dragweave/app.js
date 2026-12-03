@@ -157,23 +157,26 @@ if (logicFlow) {
         edge(`M${p.right},${p.y}H${x}V${q.y}H${q.left}`,kind);
       }
       horizontal('controls','local'); horizontal('local','sequence-cost');
-      const seq=boxes['sequence-cost'],soft=boxes.search;
-      const gap=(Math.max(boxes.controls.bottom,boxes.local.bottom,seq.bottom)+soft.top)/2;
-      edge(`M${seq.x},${seq.bottom}V${gap}H${soft.x}V${soft.top}`);
-      horizontal('prior','search','prior'); horizontal('search','shortlist');
-      const valid=boxes.validity;
-      edge(`M${boxes.shortlist.x},${boxes.shortlist.bottom}V${valid.top}`);
-      ['releases','hard','acceptance'].forEach(id => {
-        const q=boxes[id]; edge(`M${q.x},${valid.bottom}V${q.top}`);
-      });
-      ['releases','hard','acceptance'].forEach(id => {
-        const p=boxes[id]; edge(`M${p.x},${p.bottom}V${boxes.selection.top}`);
-      });
-      const prior=boxes.prior,hard=boxes.hard;
-      const priorGap=(valid.bottom+hard.top)/2-6;
-      edge(`M${prior.left},${prior.y}H20V${priorGap}H${hard.x}V${hard.top}`,'prior');
-      const feedbackGap=(Math.max(prior.bottom,soft.bottom,boxes.shortlist.bottom)+valid.top)/2;
-      edge(`M${soft.x},${soft.bottom}V${feedbackGap}H8V${boxes.controls.y}H${boxes.controls.left}`,'feedback');
+      horizontal('sequence-cost','search');
+      const soft=boxes.search, shortlist=boxes.shortlist;
+      const gap=(soft.bottom+shortlist.top)/2;
+      edge(`M${soft.x},${soft.bottom}V${gap}H${shortlist.x}V${shortlist.top}`);
+      horizontal('shortlist','validity'); horizontal('validity','acceptance');
+      const valid=boxes.validity, release=boxes.releases, hard=boxes.hard;
+      const lowerGap=(valid.bottom+hard.top)/2;
+      edge(`M${valid.x},${valid.bottom}V${lowerGap}H${release.x}V${release.top}`);
+      edge(`M${valid.x},${valid.bottom}V${hard.top}`);
+      const selected=boxes.selection, accept=boxes.acceptance;
+      edge(`M${accept.x},${accept.bottom}V${selected.top}`);
+      horizontal('hard','selection');
+      const bottomLane=Math.max(release.bottom,hard.bottom,selected.bottom)+16;
+      edge(`M${release.x},${release.bottom}V${bottomLane}H${selected.x}V${selected.bottom}`);
+      const prior=boxes.prior;
+      const rightLane=(prior.right+shortlist.left)/2;
+      const topLane=boxes.controls.top-15;
+      edge(`M${prior.x},${prior.top}V${gap+12}H${rightLane}V${topLane}H${soft.x}V${soft.top}`,'prior');
+      edge(`M${prior.x},${prior.bottom}V${bottomLane+12}H${hard.x}V${hard.bottom}`,'prior');
+      edge(`M${soft.right},${soft.y}H${root.width-8}V8H8V${boxes.controls.y}H${boxes.controls.left}`,'feedback');
     }
     updateFlowMotion();
   }
