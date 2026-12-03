@@ -72,19 +72,26 @@ video { width: 100%; height: auto; aspect-ratio: 16/9; background: #f1f1f1; bord
 .equation p { color: #626262; font-size: .875rem; line-height: 1.65; margin: 4px 0 0; }
 .math-scroll { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: 3px 0 12px; }
 .latex-equation { max-width: 100%; height: auto; }
-.flow-legend { display: flex; flex-wrap: wrap; gap: 12px 26px; color: #656565; font-size: .875rem; margin: 24px 0 6px; }
+/* The diagram uses restrained colors only to distinguish computational roles. */
+.flow-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; color: #536071; font-size: .875rem; margin: 24px 0 10px; }
 .flow-legend > span { display: inline-flex; align-items: center; gap: 8px; }
-.flow-legend i { width: 24px; border-top: 1.5px solid #737373; }
-.flow-legend .line-prior { border-top-style: dashed; }
-.flow-legend .line-feedback { border-top-style: dotted; }
-.flow-motion { margin-left: auto; padding: 5px 9px; border: 1px solid #c9c9c9; border-radius: 2px; background: #fff; color: #555; font-size: .875rem; }
-.flow-motion:hover { border-color: #777; color: #111; }
+.flow-legend i { width: 27px; border-top: 2px solid #526fab; }
+.flow-legend .line-verified { border-color: #775d9f; }
+.flow-legend .line-prior { border-color: #ad7c32; border-top-style: dashed; }
+.flow-legend .line-feedback { border-color: #a5637d; border-top-style: dotted; }
+.flow-motion { margin-left: auto; padding: 7px 12px; border: 1px solid #cbd3df; border-radius: 6px; background: #fff; color: #536071; font-size: .875rem; }
+.flow-motion:hover { border-color: #8394af; color: #263b5e; }
 .logic-flow { position: relative; padding: 32px 32px 20px; }
 .flow-connections { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; overflow: visible; }
 /* Read each computation lane from left to right. The prior is shared, not a search step. */
 #mathematics { width: min(1320px, calc(100vw - 48px)); margin-left: 50%; transform: translateX(-50%); }
-.logic-grid { position: relative; z-index: 1; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 32px; align-items: stretch; }
-.flow-stage { font-size: .9375rem; margin: 0; color: #555; font-weight: 400; width: fit-content; padding-right: 12px; background: #fff; position: relative; z-index: 2; }
+.logic-grid { position: relative; z-index: 1; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 38px 36px; align-items: stretch; }
+.flow-stage { display: flex; flex-direction: column; gap: 5px; font-size: .875rem; line-height: 1.5; margin: 0; color: #56657b; font-weight: 400; position: relative; z-index: 2; padding: 0 2px; }
+.flow-stage strong { font-size: 1rem; font-weight: 600; }
+.flow-stage span { color: #677387; }
+.stage-search strong { color: #375b96; }
+.stage-verify strong { color: #6a4d91; }
+.stage-select strong { color: #91536e; }
 .stage-search { grid-area: 1 / 1 / 2 / 5; }
 .stage-verify { grid-area: 3 / 2 / 4 / 5; }
 .stage-select { grid-area: 5 / 2 / 6 / 5; }
@@ -99,11 +106,19 @@ video { width: 100%; height: auto; aspect-ratio: 16/9; background: #f1f1f1; bord
 #formula-releases { grid-area: 6 / 2; }
 #formula-hard { grid-area: 6 / 3; }
 #formula-selection { grid-area: 6 / 4; }
-.flow-node { border: 1px solid #bdbdbd; padding: 15px; background: #fff; }
-.flow-node h4 { font-size: .9375rem; margin-bottom: 12px; }
-.flow-node p { font-size: .875rem; line-height: 1.6; }
+.flow-node { --node-accent: #526fab; border: 1px solid #ced8e8; border-top: 3px solid var(--node-accent); border-radius: 8px; padding: 16px; background: #fff; box-shadow: 0 2px 4px #22375406; }
+.flow-node h4 { color: #30486f; font-size: .9375rem; margin-bottom: 14px; }
+.flow-node p { color: #536071; font-size: .875rem; line-height: 1.65; }
+#formula-shortlist, #formula-validity, #formula-acceptance { --node-accent: #775d9f; border-color: #dcd2e9; border-top-color: var(--node-accent); }
+#formula-shortlist h4, #formula-validity h4, #formula-acceptance h4 { color: #614581; }
+#formula-releases, #formula-hard, #formula-selection { --node-accent: #a5637d; border-color: #e6d3dc; border-top-color: var(--node-accent); }
+#formula-releases h4, #formula-hard h4, #formula-selection h4 { color: #844861; }
+#formula-selection { background: #fff9fc; border-width: 2px; border-top-width: 3px; }
+#formula-prior { --node-accent: #ad7c32; border-color: #e1cda7; border-top-color: var(--node-accent); background: #fcf7ec; box-shadow: none; }
+#formula-prior h4 { color: #805b23; }
+.prior-label { display: block; font-size: .75rem; letter-spacing: .06em; font-weight: 400; margin-bottom: 9px; color: #96723c; }
 .flow-wide .flow-content { display: block; }
-.flow-output { position: relative; margin: 28px 32px 40px; border: 1px solid #bdbdbd; padding: 18px 24px; text-align: center; }
+.flow-output { position: relative; margin: 28px 32px 40px; border: 1px solid #cad4e1; border-radius: 8px; background: #f5f8fc; padding: 18px 24px; text-align: center; }
 .flow-output::before { content: ''; position: absolute; top: -49px; left: 50%; height: 44px; border-left: 1.5px solid #737373; }
 .flow-output::after { content: ''; position: absolute; top: -7px; left: calc(50% - 4px); border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 7px solid #737373; }
 .flow-output h3 { font-size: 1rem; margin: 0 0 8px; }
@@ -134,6 +149,7 @@ dialog > img { max-width: none; width: auto; height: auto; }
  .equations { grid-template-columns: repeat(2,minmax(0,1fr)); }
  #mathematics { width: 100%; }
  .logic-grid { grid-template-columns: 1fr; row-gap: 46px; }
+ .logic-flow { padding: 24px 24px 20px; }
  .logic-grid > .flow-node { grid-area: auto !important; }
  .flow-stage { display: none; }
  .flow-wide .flow-content { grid-template-columns: 1fr; gap: 0; }

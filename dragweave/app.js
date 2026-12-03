@@ -104,23 +104,46 @@ if (logicFlow) {
     flowSvg.setAttribute('viewBox', `0 0 ${root.width} ${root.height}`);
     flowSvg.replaceChildren();
     const defs = document.createElementNS(svgNamespace, 'defs');
-    const marker = document.createElementNS(svgNamespace, 'marker');
-    Object.entries({id:'logic-arrow', viewBox:'0 0 8 8', refX:'8', refY:'4',
-      markerWidth:'7', markerHeight:'7', orient:'auto'}).forEach(([k,v]) => marker.setAttribute(k,v));
-    const triangle = document.createElementNS(svgNamespace, 'path');
-    triangle.setAttribute('d', 'M0 0L8 4L0 8Z');
-    triangle.setAttribute('fill', '#737373');
-    marker.append(triangle); defs.append(marker); flowSvg.append(defs);
+    const edgeColors={data:'#526fab',verified:'#775d9f',prior:'#ad7c32',feedback:'#a5637d',choice:'#a5637d'};
+    for (const [kind,color] of Object.entries(edgeColors)) {
+      const marker = document.createElementNS(svgNamespace, 'marker');
+      Object.entries({id:'logic-arrow-'+kind, viewBox:'0 0 8 8', refX:'8', refY:'4',
+        markerWidth:'7', markerHeight:'7', orient:'auto'}).forEach(([k,v]) => marker.setAttribute(k,v));
+      const triangle = document.createElementNS(svgNamespace, 'path');
+      triangle.setAttribute('d', 'M0 0L8 4L0 8Z');
+      triangle.setAttribute('fill', color);
+      marker.append(triangle); defs.append(marker);
+    }
+    flowSvg.append(defs);
+    // Group related calculations without turning the shared prior into a sequential step.
+    if (!window.matchMedia('(max-width: 900px)').matches) {
+      const groups=[
+        {stage:'.stage-search',ids:['controls','local','sequence-cost','search'],fill:'#f1f5fc',stroke:'#d8e2f1'},
+        {stage:'.stage-verify',ids:['shortlist','validity','acceptance'],fill:'#f6f2fa',stroke:'#e4daef'},
+        {stage:'.stage-select',ids:['releases','hard','selection'],fill:'#fcf3f7',stroke:'#eedce5'}
+      ];
+      for(const group of groups) {
+        const heading=logicFlow.querySelector(group.stage).getBoundingClientRect();
+        const selected=group.ids.map(id=>boxes[id]);
+        const x=Math.min(...selected.map(b=>b.left))-16;
+        const y=heading.top-root.top-14;
+        const right=Math.max(...selected.map(b=>b.right))+16;
+        const bottom=Math.max(...selected.map(b=>b.bottom))+16;
+        const panel=document.createElementNS(svgNamespace,'rect');
+        Object.entries({x,y,width:right-x,height:bottom-y,rx:12,fill:group.fill,stroke:group.stroke,'stroke-width':1,'class':'flow-panel'}).forEach(([k,v])=>panel.setAttribute(k,v));
+        flowSvg.append(panel);
+      }
+    }
     let edgeIndex = 0;
     function edge(d, kind='data') {
       const path = document.createElementNS(svgNamespace, 'path');
-      Object.entries({d, fill:'none', stroke:'#737373', 'stroke-width':'1.4',
-        'marker-end':'url(#logic-arrow)', 'data-connection':kind}).forEach(([k,v]) => path.setAttribute(k,v));
+      Object.entries({d, fill:'none', stroke:edgeColors[kind], 'stroke-width':'1.65',
+        'marker-end':`url(#logic-arrow-${kind})`, 'data-connection':kind}).forEach(([k,v]) => path.setAttribute(k,v));
       if (kind==='prior') path.setAttribute('stroke-dasharray', '6 5');
       if (kind==='feedback') path.setAttribute('stroke-dasharray', '2 6');
       flowSvg.append(path);
       const dot = document.createElementNS(svgNamespace, 'circle');
-      Object.entries({r:'2.5', fill:'#333', stroke:'#fff', 'stroke-width':'.7',
+      Object.entries({r:'2.7', fill:edgeColors[kind], stroke:'#fff', 'stroke-width':'.7',
         class:'flow-signal', 'data-direction':kind}).forEach(([k,v]) => dot.setAttribute(k,v));
       const motion = document.createElementNS(svgNamespace, 'animateMotion');
       const duration = Math.max(1.6, path.getTotalLength()/65);
@@ -143,12 +166,12 @@ if (logicFlow) {
       adjacent('controls','local'); adjacent('local','sequence-cost');
       outside('sequence-cost','search','right',0);
       adjacent('prior','search','prior'); adjacent('search','shortlist');
-      adjacent('shortlist','validity'); adjacent('validity','releases');
-      outside('validity','hard','right',1);
-      outside('validity','acceptance','right',2);
-      outside('releases','selection','left',1);
-      outside('hard','selection','left',2);
-      adjacent('acceptance','selection');
+      adjacent('shortlist','validity'); adjacent('validity','releases','verified');
+      outside('validity','hard','right',1,'verified');
+      outside('validity','acceptance','right',2,'verified');
+      outside('releases','selection','left',1,'choice');
+      outside('hard','selection','left',2,'choice');
+      adjacent('acceptance','selection','verified');
       outside('prior','hard','left',3,'prior');
       outside('search','controls','left',0,'feedback');
     } else {
@@ -159,18 +182,18 @@ if (logicFlow) {
       horizontal('controls','local'); horizontal('local','sequence-cost');
       horizontal('sequence-cost','search');
       const soft=boxes.search, shortlist=boxes.shortlist;
-      const gap=(soft.bottom+shortlist.top)/2;
+      const gap=shortlist.top-25;
       edge(`M${soft.x},${soft.bottom}V${gap}H${shortlist.x}V${shortlist.top}`);
-      horizontal('shortlist','validity'); horizontal('validity','acceptance');
+      horizontal('shortlist','validity'); horizontal('validity','acceptance','verified');
       const valid=boxes.validity, release=boxes.releases, hard=boxes.hard;
-      const lowerGap=(valid.bottom+hard.top)/2;
-      edge(`M${valid.x},${valid.bottom}V${lowerGap}H${release.x}V${release.top}`);
-      edge(`M${valid.x},${valid.bottom}V${hard.top}`);
+      const lowerGap=hard.top-25;
+      edge(`M${valid.x},${valid.bottom}V${lowerGap}H${release.x}V${release.top}`,'verified');
+      edge(`M${valid.x},${valid.bottom}V${hard.top}`,'verified');
       const selected=boxes.selection, accept=boxes.acceptance;
-      edge(`M${accept.x},${accept.bottom}V${selected.top}`);
-      horizontal('hard','selection');
+      edge(`M${accept.x},${accept.bottom}V${selected.top}`,'verified');
+      horizontal('hard','selection','choice');
       const bottomLane=Math.max(release.bottom,hard.bottom,selected.bottom)+16;
-      edge(`M${release.x},${release.bottom}V${bottomLane}H${selected.x}V${selected.bottom}`);
+      edge(`M${release.x},${release.bottom}V${bottomLane}H${selected.x}V${selected.bottom}`,'choice');
       const prior=boxes.prior;
       const rightLane=(prior.right+shortlist.left)/2;
       const topLane=boxes.controls.top-15;
