@@ -196,3 +196,8 @@ dialog > img { max-width: none; width: auto; height: auto; }
  .flow-output::after { left: calc(87.5% + 4px); }
  .flow-output-signal { left: calc(87.5% + 5.5px); }
 }
+
+/* Native paired clips have equal heights without letterboxing. */
+.video-pair.matched-pair { grid-template-columns: 638fr 400fr; gap: 20px; align-items: start; }
+.video-pair.matched-pair video { aspect-ratio: auto; height: auto; background: #fff; }
+@media (max-width: 760px) { .video-pair.matched-pair { grid-template-columns: 1fr; } }
