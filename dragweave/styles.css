@@ -22,12 +22,8 @@ h4 { font-size: 1.0625rem; margin: 0 0 16px; }
 .site-header nav a { text-decoration: none; color: #676767; }
 .site-header nav a:hover { color: #111; text-decoration: underline; }
 main { max-width: 1100px; margin: 0 auto; padding: 0 30px; }
-.project-title { text-align: center; padding: 22px 0; margin: 20px auto 34px; }
-.title-copy { position: relative; }
-.paper-title { font-size: clamp(1.4rem, 2.7vw, 1.9rem); line-height: 1.45; font-weight: 600; margin: 0 auto 18px; }
-.authors { margin: 0 0 10px; color: #494949; }
-.review-status { margin: 0; color: #6a6a6a; font-size: .9375rem; }
 .section { margin: 0 auto 76px; }
+#film { padding-top: 24px; }
 .section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
 .section-heading h2 { margin-bottom: 20px; }
 .section-heading p { color: #737373; font-size: .875rem; }
@@ -155,10 +151,6 @@ dialog > img { max-width: none; width: auto; height: auto; }
  .site-header { flex-wrap: wrap; padding: 18px 22px; gap: 16px; }
  .site-header nav { width: 100%; overflow-x: auto; gap: 20px; padding-bottom: 4px; white-space: nowrap; font-size: .875rem; }
  main { padding: 0 22px; }
- .project-title { margin: 12px auto 28px; padding: 16px 0; }
- .paper-title { font-size: 1.35rem; }
- .paper-title br { display: none; }
- .review-status { font-size: .875rem; }
  h2 { font-size: 1.55rem; }
  .section { margin-bottom: 54px; }
  .section-heading { display: block; }

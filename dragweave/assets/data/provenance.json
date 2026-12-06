@@ -261,5 +261,5 @@
   "video_background": "Pure-white editorial canvas, subtitle band and empty native simulation viewports. Obstacle geometry and recorded physical scenes retain their colors.",
   "video_audio": "English narration only. No music or original physical sound.",
   "video_presentation": "The final white card points to the paper for modeling details and additional experimental results. All earlier scenes, narration and subtitle timing are unchanged.",
-  "website_presentation": "Compact plain title with anonymous authors and review status. Duplicate decorative title videos and their playback control removed."
+  "website_presentation": "Video-first page. The entire title/authorship/review-status section above the film is removed. The existing navigation leads directly to the video overview."
 }
