@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
   "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
-  "video_version": "v31",
-  "video_sha256": "eb05e005ad318caa7f01429be4ad58b43dcbacec53432cef3c38c410fed95eba",
+  "video_version": "v32",
+  "video_sha256": "91b1e2c80acf958d6fbbf9a7cfad9ece4e4f46b5967f68d67b1c2e41d1ca5954",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -52,7 +52,7 @@
     "assets/video/hero-pitcher-repair-opt.mp4": "e91ee58ba22a8ab5e79c476eb5c867faec79ebd8f81a66cfee352e2087b7718b",
     "assets/video/refinement.mp4": "1d5527dd612c6b0a2991f5aa6747277925b89b1f9df1cb2120be8078f996d10e",
     "assets/video/hero-bottle-refine-opt.mp4": "a02057239bd0045128db261f3df5bcf31b5a90f3e36c538f349c4c27156943a9",
-    "assets/video/supplementary.mp4": "eb05e005ad318caa7f01429be4ad58b43dcbacec53432cef3c38c410fed95eba",
+    "assets/video/supplementary.mp4": "91b1e2c80acf958d6fbbf9a7cfad9ece4e4f46b5967f68d67b1c2e41d1ca5954",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "848891184a631c74645a68642a82298a11c8dc594306afd26588971742d2f518",
@@ -260,5 +260,6 @@
   "video_opening": "Complete manuscript title displayed in uniform title typography, narrated in full and subtitled. Later scene timing and single-blur footage retained.",
   "video_background": "Pure-white editorial canvas, subtitle band and empty native simulation viewports. Obstacle geometry and recorded physical scenes retain their colors.",
   "video_audio": "English narration only. No music or original physical sound.",
-  "video_presentation": "Two aligned editorial text columns organize the current geometric/quasi-static model and future dynamics constraints over the unchanged pale moving failure backgrounds. Other film scenes, narration, subtitles and timing retain the previous presentation."
+  "video_presentation": "The final white card points to the paper for modeling details and additional experimental results. All earlier scenes, narration and subtitle timing are unchanged.",
+  "website_presentation": "Compact plain title with anonymous authors and review status. Duplicate decorative title videos and their playback control removed."
 }
