@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
   "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
-  "video_version": "v23",
-  "video_sha256": "339b6f61acd7b23764c3ecb4ab4bc828c3d900276419479fe953897667debb7f",
+  "video_version": "v24",
+  "video_sha256": "bdfa43c1bd0eaa0184cc702f925a7d65d0f27e921b4e4f784c37c16662044ae4",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -28,7 +28,7 @@
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "7106b0049e86423ff08729f882e891b1d540dd260a674e8833492c10cd0b7600",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
-    "assets/images/video-poster.jpg": "bee7c5fa8a3af90d5174d69f51b3e6d6f2b9671ee95fac17e658c5904768680d",
+    "assets/images/video-poster.jpg": "db7eb787597a65b533ed04b32dc47897ed9420e0e62bce76566c1d7dc39998ff",
     "assets/images/fig01_drag_trajectory.jpg": "5723dea28230151d510735a03f7e29c281d6b7cd31365ebbe724adfe38b40278",
     "assets/images/hero-bottle-refine-robot.jpg": "7ebf3e723fd1fce7f4f4f21f278a466fcdf0b8cce0ec2d43f8c0af5677c3eed4",
     "assets/images/optimization-poster.jpg": "de25d0f920391b44684941f4f2b79c662b2d69e4804ec20e45eef7b90bb3d577",
@@ -52,7 +52,7 @@
     "assets/video/hero-pitcher-repair-opt.mp4": "dad3868cfb8799cdb7c7abc308ebb482404bf7fb63f376457518d7d4646cfeec",
     "assets/video/refinement.mp4": "3b38e417b84b40f7d61d7e8cf0f349d3e407bbb501edbe2d8308c18d5d196235",
     "assets/video/hero-bottle-refine-opt.mp4": "9180bf60c983d65d25b7b4b5ac44a6f5713691cb2dddf9a45ec25c990fd6f2b6",
-    "assets/video/supplementary.mp4": "339b6f61acd7b23764c3ecb4ab4bc828c3d900276419479fe953897667debb7f",
+    "assets/video/supplementary.mp4": "bdfa43c1bd0eaa0184cc702f925a7d65d0f27e921b4e4f784c37c16662044ae4",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "848891184a631c74645a68642a82298a11c8dc594306afd26588971742d2f518",
@@ -256,5 +256,6 @@
   },
   "mathematics_layout": "Connected formula diagram with directional moving markers, independent pause control and reduced-motion support. Solid data flow, dashed shared-prior dependencies, dotted CMA-ES feedback. The separate manuscript algorithm screenshot is omitted from the page. Mathematical definitions and SVG assets unchanged.",
   "video_graphics": "Plain black and gray editorial text and labels; decorative green UI and progress line removed; original scientific media colors retained",
-  "physical_video_fitting": "Direct cropped source with one decorative Gaussian-blurred fill; under-table masking retained"
+  "physical_video_fitting": "Direct cropped source with one decorative Gaussian-blurred fill; under-table masking retained",
+  "video_opening": "Complete manuscript title displayed in uniform title typography, narrated in full and subtitled. Later scene timing and single-blur footage retained."
 }
