@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
   "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
-  "video_version": "v29",
-  "video_sha256": "d0bc51ae13feeced66d78d3e7965d902f7a8fe913147ea695147d2fbe11cce63",
+  "video_version": "v30",
+  "video_sha256": "d7c66d3e7f548b5820e68b7cdbb3b0d9f73208adb31ad89bd5050bddbd29d846",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -28,7 +28,7 @@
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "47137e61b5f62241f9866d55c475fe9e29275d686a7a6d0e093c5218965e99e7",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
-    "assets/images/video-poster.jpg": "8ec22121cc29002d9776190ff25a0635bfb6b27416ef01ab2e3049e3769dcb0e",
+    "assets/images/video-poster.jpg": "87a03bb884e4d4bed72d76bffe10981864eb395f65ec42e946419714b8b1239b",
     "assets/images/fig01_drag_trajectory.jpg": "5723dea28230151d510735a03f7e29c281d6b7cd31365ebbe724adfe38b40278",
     "assets/images/hero-bottle-refine-robot.jpg": "4c680d9b2aa93cd4e1dcc4724f32a90e8d9b9bddc8bf14e8932541048372045b",
     "assets/images/optimization-poster.jpg": "1c8a95fa636a7eb8c9f3205540811125e75cba8a16b142ae5d7afb70071632b4",
@@ -52,7 +52,7 @@
     "assets/video/hero-pitcher-repair-opt.mp4": "e91ee58ba22a8ab5e79c476eb5c867faec79ebd8f81a66cfee352e2087b7718b",
     "assets/video/refinement.mp4": "1d5527dd612c6b0a2991f5aa6747277925b89b1f9df1cb2120be8078f996d10e",
     "assets/video/hero-bottle-refine-opt.mp4": "a02057239bd0045128db261f3df5bcf31b5a90f3e36c538f349c4c27156943a9",
-    "assets/video/supplementary.mp4": "d0bc51ae13feeced66d78d3e7965d902f7a8fe913147ea695147d2fbe11cce63",
+    "assets/video/supplementary.mp4": "d7c66d3e7f548b5820e68b7cdbb3b0d9f73208adb31ad89bd5050bddbd29d846",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "848891184a631c74645a68642a82298a11c8dc594306afd26588971742d2f518",
@@ -136,7 +136,7 @@
   "video_remaining_timeline_unchanged": false,
   "video_opening_kind": "repair",
   "video_opening_sequence": 1,
-  "video_duration_s": 184.96666666666667,
+  "video_duration_s": 170.96666666666667,
   "video_opening_complete_recording": true,
   "video_opening_source_duration_s": 10.8,
   "video_downstream_time_shift_s": 6.6,
@@ -260,5 +260,5 @@
   "video_opening": "Complete manuscript title displayed in uniform title typography, narrated in full and subtitled. Later scene timing and single-blur footage retained.",
   "video_background": "Pure-white editorial canvas, subtitle band and empty native simulation viewports. Obstacle geometry and recorded physical scenes retain their colors.",
   "video_audio": "English narration only. No music or original physical sound.",
-  "video_presentation": "Fixed simulation camera crop and scale across stages; equal-height simulation/robot pairs; large sequential method executions; compact four-object grid. Accepted fixed 4:5 robot crops. No music or decorative blur."
+  "video_presentation": "Full-width eight-window pale title mosaic; simultaneous 1x4 comparison of two grasp-IK solutions; pale moving failure backgrounds behind limitations and future work. Main robot execution remains at source speed. No music or added blur."
 }
