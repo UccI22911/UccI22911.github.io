@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
   "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
-  "video_version": "v35",
-  "video_sha256": "b5b7cdb948a18bc6807f621897626464ed7d722017f960811f6d8d0102954e53",
+  "video_version": "v36",
+  "video_sha256": "69ef3f881e735e398f68330541b243a49cee5b48ef7665009e578c36757be258",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -52,7 +52,7 @@
     "assets/video/hero-pitcher-repair-opt.mp4": "e91ee58ba22a8ab5e79c476eb5c867faec79ebd8f81a66cfee352e2087b7718b",
     "assets/video/refinement.mp4": "d28248e5bff15a0ebf1f59f9b370953e66b5276e71a475bc683de5f45a28f968",
     "assets/video/hero-bottle-refine-opt.mp4": "a02057239bd0045128db261f3df5bcf31b5a90f3e36c538f349c4c27156943a9",
-    "assets/video/supplementary.mp4": "b5b7cdb948a18bc6807f621897626464ed7d722017f960811f6d8d0102954e53",
+    "assets/video/supplementary.mp4": "69ef3f881e735e398f68330541b243a49cee5b48ef7665009e578c36757be258",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "848891184a631c74645a68642a82298a11c8dc594306afd26588971742d2f518",
@@ -260,6 +260,6 @@
   "video_opening": "Complete manuscript title displayed in uniform title typography, narrated in full and subtitled. Later scene timing and single-blur footage retained.",
   "video_background": "Pure-white editorial canvas, subtitle band and empty native simulation viewports. Obstacle geometry and recorded physical scenes retain their colors.",
   "video_audio": "English narration only. No music or original physical sound.",
-  "video_presentation": "Closing narration and English caption now match the closing card: See the paper for modeling details and additional experimental results. Same Jenny voice and rate. All earlier scenes, captions, source motions and timings retained.",
+  "video_presentation": "Six-second complete spoken title followed by a 30-second Pitcher task/background/motivation story: task, problems with straight paths, connected grasp-IK choices and fixed-endpoint path deformation. Recorded sources and labeled conceptual connections. All method and later demonstrations retained with a common time shift.",
   "website_presentation": "Video-first page. The entire title/authorship/review-status section above the film is removed. The existing navigation leads directly to the video overview."
 }
