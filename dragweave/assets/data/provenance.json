@@ -2,8 +2,8 @@
   "paper_title": "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming",
   "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
   "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
-  "video_version": "v63",
-  "video_sha256": "9b0dd2163362266e0c99b0e1c6fe51f80b945f7de2956dd7c563480fda23ae62",
+  "video_version": "v64",
+  "video_sha256": "82575c8b31158defb2d5fca4c58da1af12b16b3b6dec3bf6a722f1f25be7b21a",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -28,7 +28,7 @@
     "assets/images/fig03_connectivity_score.jpg": "4b0dd729dc967954fc7ba6b776eb9364a4ebe512a9805354b8f34211637a2279",
     "assets/images/refinement-poster.jpg": "c777432b0a647ba55be161f07a54bc8d00b1bfd474e13bb0a6a91466813c3883",
     "assets/images/fig04_optimization_pipeline.jpg": "5b57706bb3f2ff14ee294625598f2b8a662af295aea072d4135960c8b470efe4",
-    "assets/images/video-poster.jpg": "c23595390504d92b8e11f4089b56894d3778d52112dfad9d98e3e68389dd411d",
+    "assets/images/video-poster.jpg": "f8c7d2676a420717a04f961607a82a09f5722d12af55438ce2619f0bcc480c8f",
     "assets/images/fig01_drag_trajectory.jpg": "5723dea28230151d510735a03f7e29c281d6b7cd31365ebbe724adfe38b40278",
     "assets/images/hero-bottle-refine-robot.jpg": "4c680d9b2aa93cd4e1dcc4724f32a90e8d9b9bddc8bf14e8932541048372045b",
     "assets/images/optimization-poster.jpg": "d622e20ebcb7eb8183bf08432cb339e018f0ff238136410db65c2da8418f6639",
@@ -52,7 +52,7 @@
     "assets/video/hero-pitcher-repair-opt.mp4": "3500f9eff381fcc707ea6a35a8e4d4bb1b62114c957f80910d39a39bd1df229f",
     "assets/video/refinement.mp4": "3ce794553f3274beb464b00d6eba08f7de5289a1b2c1406e28fd754a5c206e66",
     "assets/video/hero-bottle-refine-opt.mp4": "9ac5f9b20d9f51b72bf114363b00502abbaed48ab87d525569fa0cdddae6022c",
-    "assets/video/supplementary.mp4": "9b0dd2163362266e0c99b0e1c6fe51f80b945f7de2956dd7c563480fda23ae62",
+    "assets/video/supplementary.mp4": "82575c8b31158defb2d5fca4c58da1af12b16b3b6dec3bf6a722f1f25be7b21a",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "848891184a631c74645a68642a82298a11c8dc594306afd26588971742d2f518",
@@ -256,7 +256,7 @@
   "website_presentation": "Video-first page. The entire title/authorship/review-status section above the film is removed. The existing navigation leads directly to the video overview.",
   "native_animated_motivation": true,
   "compiled_manuscript_equations_in_film": true,
-  "new_external_TTS_requests": 1,
+  "new_external_TTS_requests": 0,
   "paper_led_method": true,
   "literal_table_excerpts": true,
   "animated_paper_curves": true,
@@ -391,9 +391,8 @@
   "speed_explanation_audit_sha256": "e651cd3fd897733a8b26e15a19470b31669daa9a8ee24decb604df7c357f5eea",
   "shared_DP_and_geometric_check_savings_explained": true,
   "opening_title_font_px": [
-    116,
-    116,
-    82
+    100,
+    100
   ],
   "deformation_unified_animated_page": true,
   "deformation_audit_sha256": "200c7c15d70c619fe6616744f869012fbfaf3a5edd5d95b7d764f2e411260601",
@@ -411,5 +410,8 @@
   "retained_PCM_narration_events": 71,
   "caption_cues": 75,
   "independent_failure_export_unchanged": true,
-  "deformation_illustration_timing": "Geometric control illustration follows the first sentence; saved budget candidates change on word marks; the complete physical drag retains 2x source speed."
+  "deformation_illustration_timing": "Geometric control illustration follows the first sentence; saved budget candidates change on word marks; the complete physical drag retains 2x source speed.",
+  "opening_title_line_count": 2,
+  "opening_title_equal_font_and_weight": true,
+  "title_layout_audit_sha256": "b141bd535dd1d0dfdc15dbf4d954ffeb8de3f9cc1c630949e2f9b1d7e9b2cbbf"
 }
