@@ -396,7 +396,7 @@
     82
   ],
   "deformation_unified_animated_page": true,
-  "deformation_audit_sha256": "a13286fef3e2de6ad013b3287882eff5b5c63465d2997ea28ddb60dabe118ee4",
+  "deformation_audit_sha256": "200c7c15d70c619fe6616744f869012fbfaf3a5edd5d95b7d764f2e411260601",
   "narration_unchanged_from_v60": true,
   "deformation_native_World_base_run": true,
   "deformation_native_audit_sha256": "05feb5832811ec75f870d98b8168a36aec634795e89c7b9d07268835ffbebf05",
@@ -410,5 +410,6 @@
   "deformation_complete_drag_speed": 2.0,
   "retained_PCM_narration_events": 71,
   "caption_cues": 75,
-  "independent_failure_export_unchanged": true
+  "independent_failure_export_unchanged": true,
+  "deformation_illustration_timing": "Geometric control illustration follows the first sentence; saved budget candidates change on word marks; the complete physical drag retains 2x source speed."
 }
