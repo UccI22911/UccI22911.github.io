@@ -3,7 +3,7 @@
   "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
   "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
   "video_version": "v72",
-  "video_sha256": "f9ac97f2d7665cc817fd7f780b98ced113522c772d615c09b8835a1e092d4d90",
+  "video_sha256": "d315c52b664d899235a9463e318fc49667c636e90e2e62869692fbf37c931db2",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -52,7 +52,7 @@
     "assets/video/hero-pitcher-repair-opt.mp4": "3500f9eff381fcc707ea6a35a8e4d4bb1b62114c957f80910d39a39bd1df229f",
     "assets/video/refinement.mp4": "90da6ffbef83be06e3928818dbbcdfe91602a783a6ee9c0ae58f60b3cbf01e48",
     "assets/video/hero-bottle-refine-opt.mp4": "9ac5f9b20d9f51b72bf114363b00502abbaed48ab87d525569fa0cdddae6022c",
-    "assets/video/supplementary.mp4": "f9ac97f2d7665cc817fd7f780b98ced113522c772d615c09b8835a1e092d4d90",
+    "assets/video/supplementary.mp4": "d315c52b664d899235a9463e318fc49667c636e90e2e62869692fbf37c931db2",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "848891184a631c74645a68642a82298a11c8dc594306afd26588971742d2f518",
@@ -479,7 +479,7 @@
   "deformation_budget_defined_as_spline_displacement": true,
   "deformation_four_original_result_panels": true,
   "limitations_white_annotation_removed": true,
-  "revision_audit_sha256": "009894868aec3bfe0a6248f28002430593579330bb343c62faeba6e8fdd51ef6",
+  "revision_audit_sha256": "dc9a41ee93a05c3c6a83a74bd4920f6338bc28cd1055b37aa604b07faf61d7e5",
   "method_encoded_frames_preserved": 3451,
   "method_PCM_identical": true
 }
