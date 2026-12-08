@@ -3,7 +3,7 @@
   "paper_sha256": "ceb2274522ab032317313fc671c6a51020faa01889ec961a47d03c9a611e3ddd",
   "manuscript_tex_sha256": "6e684f0decd732f49c148924135aec1e53dcc5954ef74dcb51616997314717c8",
   "video_version": "v69",
-  "video_sha256": "5dcde108e3a148c5f66dbe3102dd4757aead75329e4be06290378d6e21302358",
+  "video_sha256": "d0f899bb19c8d93128b797e12b111de1540e3b13781a06e0ac5788649393fe04",
   "table_rows": 8,
   "table_numeric_cells": 160,
   "formulas": {
@@ -52,7 +52,7 @@
     "assets/video/hero-pitcher-repair-opt.mp4": "3500f9eff381fcc707ea6a35a8e4d4bb1b62114c957f80910d39a39bd1df229f",
     "assets/video/refinement.mp4": "90da6ffbef83be06e3928818dbbcdfe91602a783a6ee9c0ae58f60b3cbf01e48",
     "assets/video/hero-bottle-refine-opt.mp4": "9ac5f9b20d9f51b72bf114363b00502abbaed48ab87d525569fa0cdddae6022c",
-    "assets/video/supplementary.mp4": "5dcde108e3a148c5f66dbe3102dd4757aead75329e4be06290378d6e21302358",
+    "assets/video/supplementary.mp4": "d0f899bb19c8d93128b797e12b111de1540e3b13781a06e0ac5788649393fe04",
     "assets/data/results.json": "5ab98ac5ecf3cf08254bc76dc26a37f02b7b02f35ed5d367bcbb5eedee447001",
     "assets/data/results.csv": "8ac3e9b43cfd86ae513eb9fe818f8f4477f802c318897e386aa35daf6bce6a2f",
     "assets/equations/node-cost.svg": "848891184a631c74645a68642a82298a11c8dc594306afd26588971742d2f518",
@@ -449,12 +449,15 @@
     "grasp and IK choices"
   ],
   "background_authorization_sha256": "c401fc65236f4e6b3361aa7e1f539eadab59907c33b2c731326d76cdda235452",
-  "background_story_audit_sha256": "f8f502cbda8145f6c521312232c4fc5f099e356def22d09ee254d43540f8d37b",
+  "background_story_audit_sha256": "828de91d7799be39573ba53d32f7e5abccbe0c1a4643a143d4e787ccb0dc1095",
   "method_onward_PCM_identical": true,
   "method_onward_caption_and_picture_shift_frames": 58,
   "background_layout_compact": true,
   "toy_configuration_motion_enlarged": true,
   "early_C_star_in_motivation": false,
   "IK_expanded_at_first_use": true,
-  "release_connection_and_action_synchronized": true
+  "release_connection_and_action_synchronized": true,
+  "rigid_loop_fix_audit_sha256": "306fc57f4ba2b9f0d07c4536e93ac8e418061ee072c54b6e48f4c8ef0934940a",
+  "rigid_clip_full_interval_then_hold": true,
+  "rigid_source_time_monotone": true
 }
